@@ -337,6 +337,7 @@ const teasers = [
             <ul class="pills">
               {t.beyond.active.map((a, i) => <li class="pill"><span class="dot" style={`background:${nodeColors[i % 2]}`} />{a}</li>)}
             </ul>
+            <p><a href={t.beyond.activeLink.url} target="_blank" rel="noopener noreferrer">{t.beyond.activeLink.label} ↗</a></p>
           </div>
           <div class="beyond-block">
             <h3>{t.beyond.communityTitle}</h3>

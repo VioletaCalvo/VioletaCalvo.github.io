@@ -80,6 +80,7 @@ export interface Content {
     activeTitle: string;
     activeText: string;
     active: string[];
+    activeLink: { label: string; url: string };
     communityTitle: string;
     communityText: string;
     enjoyTitle: string;
@@ -355,6 +356,7 @@ export const en: Content = {
     activeText:
       "When I'm not creating software, staying active is a priority. It keeps me healthy, focused and energized for my son and my work.",
     active: ['Pole dance & acrobatics', 'Scuba diving'],
+    activeLink: { label: 'Featured in Diario de Navarra (in Spanish): “Pole dance: it changed their lives”', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Education & community',
     communityText:
       "Education and community matter a lot to me. I've been a homeschooling mom, and my son now goes to an alternative school with a Montessori approach. What I value most is an education that respects each child's rhythms and helps them listen to themselves, resolve conflicts and collaborate. I also take part in projects with other families.",

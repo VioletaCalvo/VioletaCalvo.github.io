@@ -239,6 +239,7 @@ export const es: Content = {
     activeText:
       'Cuando no estoy creando software, mantenerme activa es una prioridad. Me mantiene sana, centrada y con energía para mi hijo y para mi trabajo.',
     active: ['Pole dance y acrobacias', 'Buceo'],
+    activeLink: { label: 'Salí en Diario de Navarra: «Pole dance: les cambió la vida»', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Educación y comunidad',
     communityText:
       'La educación y la comunidad me importan mucho. He sido madre homeschooler y ahora mi hijo va a una escuela alternativa con enfoque Montessori. Lo que más valoro es una educación que respete los ritmos de cada niño y le ayude a escucharse, resolver conflictos y colaborar. También participo en proyectos con otras familias.',

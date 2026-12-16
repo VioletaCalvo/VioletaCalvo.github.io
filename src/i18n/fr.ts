@@ -239,6 +239,7 @@ export const fr: Content = {
     activeText:
       'Quand je ne crée pas de logiciels, rester active est une priorité. Cela me garde en forme, concentrée et pleine d’énergie pour mon fils et pour mon travail.',
     active: ['Pole dance et acrobaties', 'Plongée sous-marine'],
+    activeLink: { label: 'Dans Diario de Navarra (en espagnol) : « Pole dance : cela leur a changé la vie »', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Éducation et communauté',
     communityText:
       'L’éducation et la communauté comptent beaucoup pour moi. J’ai fait l’instruction en famille, et mon fils va maintenant dans une école alternative d’inspiration Montessori. Ce que je valorise le plus, c’est une éducation qui respecte le rythme de chaque enfant et l’aide à s’écouter, à résoudre les conflits et à collaborer. Je participe aussi à des projets avec d’autres familles.',
