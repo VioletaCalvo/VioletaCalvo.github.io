@@ -4,9 +4,9 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 
 export const es: Content = {
   meta: {
-    title: 'Violeta Calvo · Ingeniera Full Stack y Technology Partner',
+    title: 'Violeta Calvo · Tecnología pensada con cariño',
     description:
-      'Violeta Calvo diseña y desarrolla aplicaciones web de principio a fin, con más de {software} años en software y más de {total} como ingeniera.',
+      'Violeta Calvo pone la tecnología al servicio de las personas, con más de {software} años en software y más de {total} como ingeniera.',
   },
   a11y: {
     skip: 'Saltar al contenido',
@@ -17,7 +17,7 @@ export const es: Content = {
     newTab: 'se abre en una pestaña nueva',
   },
   nav: {
-    tagline: 'Ingeniera Full Stack',
+    tagline: 'Producto y tecnología',
     about: 'Sobre mí',
     experience: 'Experiencia',
     work: 'Trabajo',
@@ -27,8 +27,9 @@ export const es: Content = {
     contact: 'Contacto',
   },
   hero: {
-    role: 'Ingeniera Full Stack y Technology Partner',
-    lead: 'Diseño y desarrollo aplicaciones web de principio a fin: de la idea de producto a la arquitectura, el desarrollo y el despliegue. Más de {software} años en software y más de {total} como ingeniera.',
+    role: 'Tecnología pensada con cariño',
+    claim: 'Entiendo el conjunto y hago que todo encaje, funcione y siga creciendo.',
+    lead: 'Creo en un trabajo donde cada persona disfrute dando lo mejor que tiene, y pongo la tecnología a su servicio.',
     getInTouch: 'Escríbeme',
     viewExperience: 'Ver experiencia',
     downloadCv: 'Descargar CV',
@@ -42,15 +43,14 @@ export const es: Content = {
   },
   about: {
     eyebrow: 'Sobre mí',
-    heading: 'Lo que puedo aprender importa más que lo que ya sé.',
+    heading: 'Cómo trabajo',
     paragraphs: [
-      'Llevo más de {total} años como ingeniera y más de {software} como ingeniera de software. Empecé en la industria —aerogeneradores, bicicleta pública, IoT y una patente por el camino— y en 2015 me pasé al software. Desde entonces he creado aplicaciones full stack y he participado en todas las fases del desarrollo, como Full Stack Engineer, Backend Engineer y Tech Lead.',
-      'Hoy soy Technology Partner en SustraiLab, donde convierto ideas en productos de principio a fin. Trabajo mejor en remoto, en equipos pequeños y con autonomía, donde puedo ver el impacto de lo que construyo, intercambiar ideas con mis compañeros y crecer juntos.',
-      'Valoro la flexibilidad y la comunicación asíncrona: me permiten adaptar el trabajo a mi vida y proteger el tiempo de concentración que necesito para dar lo mejor de mí. Y creo que, con una buena cultura escrita, un equipo en remoto puede ser asíncrono y a la vez estar lo bastante cerca como para ayudarse a crecer.',
+      'Empecé en la industria (aerogeneradores, bicicleta pública y una patente) y en 2015 me pasé al software, donde he sido Full Stack Engineer y Tech Lead.',
+      'Hoy creo mis propias aplicaciones en SustraiLab con un equipo de agentes de IA, cuidando la calidad de lo que sale. Me gusta trabajar con objetivos claros, cultura escrita y autonomía.',
     ],
     values: [
       { title: 'Remoto y asíncrono', text: 'Horarios flexibles que encajan con mi vida, con tiempo de concentración protegido.' },
-      { title: 'Equipos pequeños y con autonomía', text: 'Startups donde puedo ver el impacto de mi trabajo.' },
+      { title: 'Equipos pequeños y con autonomía', text: 'Donde puedo ver el impacto de mi trabajo.' },
       { title: 'Cultura escrita', text: 'Clave para trabajar en asíncrono sin dejar de intercambiar.' },
       { title: 'Crecer juntos', text: 'Compartir ideas y feedback para ayudarnos a crecer.' },
     ],
@@ -260,9 +260,9 @@ export const es: Content = {
   },
   cv: {
     title: 'Violeta Calvo — CV',
-    role: 'Ingeniera Full Stack y Technology Partner',
+    role: 'Producto y tecnología',
     profile:
-      'Ingeniera con más de {total} años de experiencia, más de {software} en software. Diseño y desarrollo aplicaciones web de principio a fin: de la idea de producto a la arquitectura, el desarrollo y el despliegue. He sido Tech Lead y trabajo mejor en equipos remotos pequeños y con autonomía.',
+      'Ingeniera con más de {total} años de experiencia, más de {software} en software. Entiendo el conjunto y hago que todo encaje, funcione y siga creciendo: producto, arquitectura y desarrollo con agentes de IA. He sido Tech Lead y trabajo mejor en equipos remotos pequeños y con autonomía.',
     contact: 'Contacto',
     skills: 'Competencias',
     skillList: [

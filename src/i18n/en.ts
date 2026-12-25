@@ -16,6 +16,7 @@ export interface Content {
   };
   hero: {
     role: string;
+    claim: string;
     lead: string;
     getInTouch: string;
     viewExperience: string;
@@ -121,9 +122,9 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 
 export const en: Content = {
   meta: {
-    title: 'Violeta Calvo · Full Stack Engineer & Technology Partner',
+    title: 'Violeta Calvo · Technology made with care',
     description:
-      'Violeta Calvo designs and builds web applications end to end, with {software}+ years in software and {total}+ years as an engineer.',
+      'Violeta Calvo puts technology at the service of people, with {software}+ years in software and {total}+ years as an engineer.',
   },
   a11y: {
     skip: 'Skip to content',
@@ -134,7 +135,7 @@ export const en: Content = {
     newTab: 'opens in a new tab',
   },
   nav: {
-    tagline: 'Full Stack Engineer',
+    tagline: 'Product and technology',
     about: 'About',
     experience: 'Experience',
     work: 'Work',
@@ -144,8 +145,9 @@ export const en: Content = {
     contact: 'Get in touch',
   },
   hero: {
-    role: 'Full Stack Engineer & Technology Partner',
-    lead: 'I design and build web applications end to end — from product idea to architecture, development and deployment. {software}+ years in software, {total}+ years as an engineer.',
+    role: 'Technology made with care',
+    claim: 'I understand the whole picture and make it all fit, work and keep growing.',
+    lead: 'I believe in work where everyone enjoys giving the best they have, and I put technology at their service.',
     getInTouch: 'Get in touch',
     viewExperience: 'View experience',
     downloadCv: 'Download CV',
@@ -159,15 +161,14 @@ export const en: Content = {
   },
   about: {
     eyebrow: 'About me',
-    heading: 'What I can learn matters more than what I already know.',
+    heading: 'How I work',
     paragraphs: [
-      "I've been an engineer for more than {total} years, and a software engineer for more than {software}. I started in industry — wind turbines, bike-sharing systems, IoT, and a patent along the way — and moved into software in 2015. Since then I've built full-stack applications and taken part in every phase of development, as Full Stack Engineer, Backend Engineer and Tech Lead.",
-      "Today I'm a Technology Partner at SustraiLab, where I turn ideas into products end to end. I do my best work remotely, in small, empowered teams where I can see the impact of what I build, exchange ideas with my colleagues and grow together.",
-      'I value flexibility and asynchronous communication: they let me fit my work around my life while protecting the focus time I need to do my best work. And I believe that with a strong written culture, a remote team can stay async and still be close enough to help each other grow.',
+      'I started in industry (wind turbines, bike sharing and a patent) and moved into software in 2015, where I\'ve been a Full Stack Engineer and Tech Lead.',
+      'Today I build my own applications at SustraiLab with a team of AI agents, keeping an eye on the quality of what comes out. I like working with clear goals, a written culture and autonomy.',
     ],
     values: [
       { title: 'Remote & async', text: 'Flexible hours that fit my life, with protected focus time.' },
-      { title: 'Small, empowered teams', text: 'Startups where I can see the impact of my work.' },
+      { title: 'Small, empowered teams', text: 'Where I can see the impact of my work.' },
       { title: 'Written culture', text: 'Key to staying async while still exchanging enough.' },
       { title: 'Grow together', text: 'Exchanging ideas and feedback to help each other grow.' },
     ],
@@ -377,9 +378,9 @@ export const en: Content = {
   },
   cv: {
     title: 'Violeta Calvo — CV',
-    role: 'Full Stack Engineer & Technology Partner',
+    role: 'Product and technology',
     profile:
-      'Engineer with {total}+ years of experience, {software}+ in software. I design and build web applications end to end, from product idea to architecture, development and deployment. Former Tech Lead; I do my best work in small, empowered remote teams.',
+      'Engineer with {total}+ years of experience, {software}+ in software. I understand the whole picture and make it all fit, work and keep growing: product, architecture and development with AI agents. I\'ve been a Tech Lead and do my best work in small, empowered remote teams.',
     contact: 'Contact',
     skills: 'Skills',
     skillList: [

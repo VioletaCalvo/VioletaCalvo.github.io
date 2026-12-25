@@ -339,8 +339,18 @@ h3 {
   color: var(--violet);
   white-space: nowrap;
 }
-.hero-lead {
+.hero-claim {
   margin-top: 28px;
+  max-width: 560px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--green-deep);
+  text-wrap: balance;
+}
+.hero-lead {
+  margin-top: 12px;
   max-width: 560px;
   font-size: 19px;
   line-height: 1.65;
@@ -1478,6 +1488,23 @@ details[open] > .job-summary .job-chevron {
 
 /* Tablet: header collapses into a menu, hero stacks */
 /* Header collapses into a menu as soon as the seven links no longer fit on one line */
+/* Room for the three hero buttons on one row */
+@media (max-width: 1320px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 440px;
+    column-gap: 32px;
+  }
+  .hero-actions .btn {
+    padding-inline: 20px;
+  }
+  .hero-visual {
+    width: 440px;
+  }
+  .currently {
+    left: 28%;
+  }
+}
+
 @media (max-width: 1320px) {
   .header-inner {
     height: 76px;
@@ -1639,8 +1666,12 @@ details[open] > .job-summary .job-chevron {
   .hero-role {
     margin-top: 12px;
   }
-  .hero-lead {
+  .hero-claim {
     margin-top: 18px;
+    font-size: 19px;
+  }
+  .hero-lead {
+    margin-top: 10px;
     font-size: 17px;
     line-height: 1.6;
   }

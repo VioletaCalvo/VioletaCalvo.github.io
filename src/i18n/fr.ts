@@ -4,9 +4,9 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 
 export const fr: Content = {
   meta: {
-    title: 'Violeta Calvo · Ingénieure Full Stack & Technology Partner',
+    title: 'Violeta Calvo · Une technologie pensée avec soin',
     description:
-      'Violeta Calvo conçoit et développe des applications web de bout en bout, avec plus de {software} ans dans le logiciel et plus de {total} ans comme ingénieure.',
+      'Violeta Calvo met la technologie au service des personnes, avec plus de {software} ans dans le logiciel et plus de {total} ans comme ingénieure.',
   },
   a11y: {
     skip: 'Aller au contenu',
@@ -17,7 +17,7 @@ export const fr: Content = {
     newTab: 's’ouvre dans un nouvel onglet',
   },
   nav: {
-    tagline: 'Ingénieure Full Stack',
+    tagline: 'Produit et technologie',
     about: 'À propos',
     experience: 'Expérience',
     work: 'Réalisations',
@@ -27,8 +27,9 @@ export const fr: Content = {
     contact: 'Me contacter',
   },
   hero: {
-    role: 'Ingénieure Full Stack & Technology Partner',
-    lead: 'Je conçois et développe des applications web de bout en bout : de l’idée produit à l’architecture, au développement et au déploiement. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
+    role: 'Une technologie pensée avec soin',
+    claim: 'Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir.',
+    lead: 'Je crois en un travail où chaque personne prend plaisir à donner le meilleur d’elle-même, et je mets la technologie à son service.',
     getInTouch: 'Me contacter',
     viewExperience: 'Voir l’expérience',
     downloadCv: 'Télécharger le CV',
@@ -42,15 +43,14 @@ export const fr: Content = {
   },
   about: {
     eyebrow: 'À propos',
-    heading: 'Ce que je peux apprendre compte plus que ce que je sais déjà.',
+    heading: 'Ma façon de travailler',
     paragraphs: [
-      'Je suis ingénieure depuis plus de {total} ans, et ingénieure logiciel depuis plus de {software} ans. J’ai commencé dans l’industrie — éoliennes, vélos en libre-service, IoT, et un brevet au passage — avant de passer au logiciel en 2015. Depuis, je crée des applications full stack et je participe à toutes les phases du développement, comme Full Stack Engineer, Backend Engineer et Tech Lead.',
-      'Aujourd’hui, je suis Technology Partner chez SustraiLab, où je transforme des idées en produits de bout en bout. Je donne le meilleur de moi-même en télétravail, dans de petites équipes autonomes où je vois l’impact de ce que je construis, où j’échange des idées avec mes collègues et où nous grandissons ensemble.',
-      'J’apprécie la flexibilité et la communication asynchrone : elles me permettent d’adapter mon travail à ma vie tout en protégeant le temps de concentration dont j’ai besoin pour bien travailler. Et je crois qu’avec une vraie culture de l’écrit, une équipe à distance peut rester asynchrone tout en restant assez proche pour s’aider à grandir.',
+      'J’ai commencé dans l’industrie (éoliennes, vélos en libre-service et un brevet) avant de passer au logiciel en 2015, où j’ai été Full Stack Engineer et Tech Lead.',
+      'Aujourd’hui, je crée mes propres applications chez SustraiLab avec une équipe d’agents d’IA, en veillant à la qualité du résultat. J’aime travailler avec des objectifs clairs, une culture de l’écrit et de l’autonomie.',
     ],
     values: [
       { title: 'À distance et en asynchrone', text: 'Des horaires flexibles adaptés à ma vie, avec du temps de concentration protégé.' },
-      { title: 'Petites équipes autonomes', text: 'Des startups où je vois l’impact de mon travail.' },
+      { title: 'Petites équipes autonomes', text: 'Là où je vois l’impact de mon travail.' },
       { title: 'Culture de l’écrit', text: 'La clé pour rester asynchrone tout en échangeant suffisamment.' },
       { title: 'Grandir ensemble', text: 'Partager idées et feedback pour s’aider à progresser.' },
     ],
@@ -260,9 +260,9 @@ export const fr: Content = {
   },
   cv: {
     title: 'Violeta Calvo — CV',
-    role: 'Ingénieure Full Stack & Technology Partner',
+    role: 'Produit et technologie',
     profile:
-      'Ingénieure avec plus de {total} ans d’expérience, dont plus de {software} dans le logiciel. Je conçois et développe des applications web de bout en bout : de l’idée produit à l’architecture, au développement et au déploiement. Ancienne Tech Lead, je donne le meilleur de moi-même dans de petites équipes autonomes, en télétravail.',
+      'Ingénieure avec plus de {total} ans d’expérience, dont plus de {software} dans le logiciel. Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir : produit, architecture et développement avec des agents d’IA. J’ai été Tech Lead et je donne le meilleur de moi-même dans de petites équipes autonomes à distance.',
     contact: 'Contact',
     skills: 'Compétences',
     skillList: [
