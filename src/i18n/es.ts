@@ -27,8 +27,7 @@ export const es: Content = {
     contact: 'Contacto',
   },
   hero: {
-    eyebrow: 'Ingeniería, producto y tecnología',
-    role: 'Tecnología pensada con cariño',
+    role: 'Ingeniería, producto y tecnología\npensados con cariño',
     claim: 'Entiendo el conjunto y hago que todo encaje, funcione y siga creciendo.',
     lead: 'Diseño y desarrollo aplicaciones de principio a fin, para que cada persona disfrute dando lo mejor que tiene. Más de {software} años en software y más de {total} como ingeniera.',
     getInTouch: 'Escríbeme',

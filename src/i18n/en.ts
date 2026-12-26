@@ -15,7 +15,6 @@ export interface Content {
     contact: string;
   };
   hero: {
-    eyebrow: string;
     role: string;
     claim: string;
     lead: string;
@@ -146,8 +145,7 @@ export const en: Content = {
     contact: 'Get in touch',
   },
   hero: {
-    eyebrow: 'Engineering, product and technology',
-    role: 'Technology made with care',
+    role: 'Engineering, product and technology\nmade with care',
     claim: 'I understand the whole picture and make it all fit, work and keep growing.',
     lead: 'I design and build applications end to end, so that everyone can enjoy giving the best they have. {software}+ years in software, {total}+ years as an engineer.',
     getInTouch: 'Get in touch',

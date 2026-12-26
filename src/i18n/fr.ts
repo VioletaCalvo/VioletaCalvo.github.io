@@ -27,8 +27,7 @@ export const fr: Content = {
     contact: 'Me contacter',
   },
   hero: {
-    eyebrow: 'Ingénierie, produit et technologie',
-    role: 'Une technologie pensée avec soin',
+    role: 'Ingénierie, produit et technologie\npensés avec soin',
     claim: 'Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir.',
     lead: 'Je conçois et développe des applications de bout en bout, pour que chaque personne prenne plaisir à donner le meilleur d’elle-même. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
     getInTouch: 'Me contacter',
