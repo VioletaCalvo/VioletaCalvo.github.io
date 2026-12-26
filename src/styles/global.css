@@ -856,6 +856,10 @@ details[open] > .job-summary .job-chevron {
   border-color: var(--green-dark);
   color: #f3f6f2;
 }
+.job-logo {
+  width: 36px;
+  height: 36px;
+}
 .job-current .job-company {
   font-size: 28px;
   color: #fff;

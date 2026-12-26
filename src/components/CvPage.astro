@@ -1,4 +1,5 @@
 ---
+import sustraiLabLogo from '../assets/sustrailab-isotipo.svg';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
@@ -204,6 +205,7 @@ const teasers = [
                   <header class="job-head">
                     <div>
                       <h3 class="job-company">
+                        {item.id === 'sustrailab' && <img class="job-logo" src={sustraiLabLogo.src} alt="" width="36" height="36" />}
                         {item.company}
                         {isCurrent && <span class="badge">{t.experience.current}</span>}
                       </h3>
