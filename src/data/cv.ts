@@ -48,7 +48,7 @@ export interface Range {
   end: string | null;
 }
 
-export type JobId = 'sustrailab' | 'hiboo' | 'greenly' | 'flitdesk' | 'brozerly';
+export type JobId = 'sustrailab' | 'studio' | 'hiboo' | 'greenly' | 'flitdesk' | 'brozerly';
 export type BreakId = 'health' | 'family';
 export type EarlierId = 'ulma' | 'hoff' | 'bonopark' | 'gamesa' | 'schneider';
 
@@ -57,6 +57,13 @@ export const jobs: ({ id: JobId; company: string; url?: string; tech: string[] }
     id: 'sustrailab',
     company: 'SustraiLab',
     start: '2025-06-01',
+    end: null,
+    tech: [],
+  },
+  {
+    id: 'studio',
+    company: 'Sustrai Studio',
+    start: '2026-01-01',
     end: null,
     tech: [],
   },
@@ -120,7 +127,7 @@ export const timeline = [
 const MS_PER_YEAR = 1000 * 60 * 60 * 24 * 365;
 
 export const experienceRanges = {
-  software: jobs.map(({ start, end }) => ({ start, end })),
+  software: jobs.filter((j) => j.id !== 'studio').map(({ start, end }) => ({ start, end })),
   industrial: earlier.filter((e) => e.industrial).map(({ start, end }) => ({ start, end })),
 };
 

@@ -330,6 +330,12 @@ h3 {
   letter-spacing: -0.04em;
   white-space: nowrap;
 }
+.hero-eyebrow {
+  margin-top: 20px;
+}
+.hero-eyebrow + .hero-role {
+  margin-top: 6px;
+}
 .hero-role {
   margin-top: 18px;
   font-size: clamp(18px, 2.1vw, 28px);
@@ -339,8 +345,18 @@ h3 {
   color: var(--violet);
   white-space: nowrap;
 }
-.hero-lead {
+.hero-claim {
   margin-top: 28px;
+  max-width: 560px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--green-deep);
+  text-wrap: balance;
+}
+.hero-lead {
+  margin-top: 12px;
   max-width: 560px;
   font-size: 19px;
   line-height: 1.65;
@@ -358,6 +374,9 @@ h3 {
   position: relative;
   width: 520px;
   aspect-ratio: 1;
+}
+.hero-spark {
+  opacity: 0;
 }
 .hero-ring {
   position: absolute;
@@ -1448,6 +1467,75 @@ details[open] > .job-summary .job-chevron {
   gap: 12px;
 }
 
+/* ================= Motion ================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The small dotted circle turns; the connectors and their big dots stay put */
+  .hero-orbit {
+    animation: orbit-dots 1.4s linear infinite;
+  }
+  /* Purple sparkles now and then on the dotted circle, each at its own time */
+  .hero-spark {
+    animation: spark 7s ease-in-out infinite;
+  }
+  g:nth-of-type(2) > .hero-spark {
+    animation-delay: 1.7s;
+  }
+  g:nth-of-type(3) > .hero-spark {
+    animation-delay: 3.6s;
+  }
+  g:nth-of-type(4) > .hero-spark {
+    animation-delay: 5.2s;
+  }
+  .btn {
+    transition:
+      background-color 0.15s,
+      color 0.15s,
+      border-color 0.15s,
+      transform 0.2s cubic-bezier(0.23, 1, 0.32, 1),
+      box-shadow 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .btn svg {
+    transition: transform 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  @media (hover: hover) {
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgb(62 42 85 / 0.16);
+    }
+    .btn-ghost:hover {
+      box-shadow: none;
+    }
+    .btn:hover svg {
+      transform: scale(1.18) rotate(-6deg);
+    }
+  }
+  .btn:active {
+    transform: scale(0.97);
+    box-shadow: none;
+  }
+}
+
+@keyframes spark {
+  0%,
+  16%,
+  100% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  8% {
+    opacity: 1;
+    transform: scale(1.6) rotate(45deg);
+  }
+}
+
+/* One dash plus one gap, so the loop has no jump */
+@keyframes orbit-dots {
+  to {
+    stroke-dashoffset: -10;
+  }
+}
+
 /* ================= Responsive ================= */
 
 @media (max-width: 1240px) {
@@ -1478,6 +1566,23 @@ details[open] > .job-summary .job-chevron {
 
 /* Tablet: header collapses into a menu, hero stacks */
 /* Header collapses into a menu as soon as the seven links no longer fit on one line */
+/* Room for the three hero buttons on one row */
+@media (max-width: 1320px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 440px;
+    column-gap: 32px;
+  }
+  .hero-actions .btn {
+    padding-inline: 20px;
+  }
+  .hero-visual {
+    width: 440px;
+  }
+  .currently {
+    left: 28%;
+  }
+}
+
 @media (max-width: 1320px) {
   .header-inner {
     height: 76px;
@@ -1639,8 +1744,12 @@ details[open] > .job-summary .job-chevron {
   .hero-role {
     margin-top: 12px;
   }
-  .hero-lead {
+  .hero-claim {
     margin-top: 18px;
+    font-size: 19px;
+  }
+  .hero-lead {
+    margin-top: 10px;
     font-size: 17px;
     line-height: 1.6;
   }
