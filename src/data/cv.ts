@@ -63,7 +63,7 @@ export const jobs: ({ id: JobId; company: string; url?: string; tech: string[] }
   {
     id: 'studio',
     company: 'Sustrai Studio',
-    start: '2026-01-01',
+    start: '2026-10-01',
     end: null,
     tech: [],
   },

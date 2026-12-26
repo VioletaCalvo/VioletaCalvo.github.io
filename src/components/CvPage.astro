@@ -1,4 +1,6 @@
 ---
+import sustraiLabLogo from '../assets/sustrailab-isotipo.svg';
+import sustraiStudioLogo from '../assets/isotipo.png';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
@@ -48,6 +50,8 @@ const values = [
 // Only the latest jobs show in full; the rest open on demand to keep the page short.
 const expandedJobs = new Set(timeline.filter((item) => item.kind === 'job').slice(0, 3).map((item) => item.id));
 
+const jobLogos = { sustrailab: sustraiLabLogo.src, studio: sustraiStudioLogo.src };
+
 const nodeColors = ['#7E5A9B', '#7FB7B4', '#8FAF9B'];
 
 // Square crops of each site's screenshot, centred on its most recognisable part.
@@ -73,7 +77,6 @@ const teasers = [
     <section id="top" class="container hero">
       <div class="hero-text">
         <h1 class="hero-name">Violeta Calvo</h1>
-        <p class="eyebrow hero-eyebrow">{t.hero.eyebrow}</p>
         <p class="hero-role">{t.hero.role}</p>
         <p class="hero-claim">{t.hero.claim}</p>
         <p class="hero-lead" set:html={html(t.hero.lead)} />
@@ -204,6 +207,7 @@ const teasers = [
                   <header class="job-head">
                     <div>
                       <h3 class="job-company">
+                        {item.id in jobLogos && <img class:list={['job-logo', `job-logo-${item.id}`]} src={jobLogos[item.id as keyof typeof jobLogos]} alt="" width="44" height="44" />}
                         {item.company}
                         {isCurrent && <span class="badge">{t.experience.current}</span>}
                       </h3>

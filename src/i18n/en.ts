@@ -15,7 +15,6 @@ export interface Content {
     contact: string;
   };
   hero: {
-    eyebrow: string;
     role: string;
     claim: string;
     lead: string;
@@ -146,8 +145,7 @@ export const en: Content = {
     contact: 'Get in touch',
   },
   hero: {
-    eyebrow: 'Engineering, product and technology',
-    role: 'Technology made with care',
+    role: 'Engineering, product and technology\nmade with care',
     claim: 'I understand the whole picture and make it all fit, work and keep growing.',
     lead: 'I design and build applications end to end, so that everyone can enjoy giving the best they have. {software}+ years in software, {total}+ years as an engineer.',
     getInTouch: 'Get in touch',
@@ -204,7 +202,7 @@ export const en: Content = {
       studio: {
         role: 'My brand',
         intro:
-          'My individual projects: websites for people and groups close to me, and IZARIMA, an astrology and self-knowledge app in the making. Built the same way.',
+          'My individual projects: solutions for people and groups close to me, and IZARIMA, an astrology and self-knowledge app in the making. Built the same way.',
         bullets: [],
         tags: [],
       },
@@ -269,7 +267,7 @@ export const en: Content = {
     stack: ['Claude', 'Automated reviews', 'Scheduled tasks'],
   },
   work: {
-    meta: { title: 'Projects · Violeta Calvo', description: 'Case studies and websites by Violeta Calvo: AI automation and sites made with Sustrai Studio.' },
+    meta: { title: 'Projects · Violeta Calvo', description: 'Case studies and projects by Violeta Calvo: AI automation and solutions made with Sustrai Studio.' },
     eyebrow: 'Projects',
     heading: 'Some things I’ve built',
     seeAll: 'See all projects',
@@ -279,21 +277,21 @@ export const en: Content = {
   },
   projects: {
     eyebrow: 'Projects',
-    heading: 'Websites made with Sustrai Studio',
-    text: 'Sustrai Studio is my own brand for websites for people and groups close to me, from the first idea to going live.',
+    heading: 'Solutions made with Sustrai Studio',
+    text: 'Sustrai Studio is my own brand for tailored solutions for people and groups close to me, from the first idea to going live.',
     backendLabel: 'Backend',
     items: {
       zirkoloretsua: {
         client: 'Circus company',
-        summary: 'A website with their shows and an agenda the company updates on its own.',
-        text: 'A website in Spanish and Basque with their shows and an agenda of performances, which the company updates on its own from an admin area with sign-in by email code. Design by Jabugrafik.',
+        summary: 'Their shows and an agenda the company updates on its own.',
+        text: 'In Spanish and Basque, with their shows and an agenda of performances, which the company updates on its own from an admin area with sign-in by email code. Design by Jabugrafik.',
         backend: 'A small Cloudflare Worker with a D1 database for the agenda, and an admin area behind email-code sign-in (Cloudflare Access) where the company adds its own events.',
         imageAlt: 'Home page of the Zirkoloretsua website',
       },
       laluciernaga: {
         client: 'Mountain group',
         summary: 'The group’s hikes, photos and poems, moved from WordPress, with member sign-in.',
-        text: 'The group’s website with its hikes, photos and poems, moved over from WordPress. Members sign in to see the details, and an administrator approves each new access.',
+        text: 'The group gathers its hikes, photos and poems, moved over from WordPress. Members sign in to see the details, and an administrator approves each new access.',
         backend: 'Cloudflare Workers with a D1 database and R2 file storage, sign-in with Better Auth, and an admin area to add hike entries. Photos are resized in the browser and capped at 1 MB on the server.',
         imageAlt: 'Home page of the La Luciérnaga website',
       },
@@ -360,7 +358,7 @@ export const en: Content = {
     activeLink: { label: 'Featured in Diario de Navarra (in Spanish): “Pole dance: it changed their lives”', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Education & community',
     communityText:
-      "Education and community matter a lot to me. I've been a homeschooling mom, and my son now goes to an alternative school with a Montessori approach. What I value most is an education that respects each child's rhythms and helps them listen to themselves, resolve conflicts and collaborate. I also take part in projects with other families.",
+      "Education and community matter a lot to me. I've been a homeschooling mom, and my son now goes to an alternative school with a Montessori approach. What I value most is an education that respects each person's rhythms and helps them listen to themselves, resolve conflicts and collaborate. I also take part in projects with other families.",
     enjoyTitle: 'I also enjoy',
     enjoy: [
       'Playing with my son',
@@ -405,7 +403,7 @@ export const en: Content = {
     experience: 'Experience',
     jobs: {
       sustrailab: 'Web and SaaS apps built as a team, with my business partner, with a team of AI agents that builds and reviews.',
-      studio: 'My individual projects: websites for people and groups close to me, and IZARIMA (astrology and self-knowledge), in the making.',
+      studio: 'My individual projects: solutions for people and groups close to me, and IZARIMA (astrology and self-knowledge), in the making.',
       hiboo:
         'Backend migration to a hexagonal architecture; rotating Tech Lead role in the product trio. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead from August 2022: 1:1s, PR reviews and technical design. Node.js, React, PostgreSQL, AWS.',
@@ -422,8 +420,8 @@ export const en: Content = {
     ],
     projectsTitle: 'Projects · Sustrai Studio',
     projects: {
-      zirkoloretsua: 'Circus company website (ES/EU) with a self-managed agenda. Next.js, Cloudflare Workers, D1.',
-      laluciernaga: 'Mountain group website moved from WordPress, with member sign-in. Astro, Cloudflare, Better Auth.',
+      zirkoloretsua: 'Solution for a circus company (ES/EU), with a self-managed agenda. Next.js, Cloudflare Workers, D1.',
+      laluciernaga: 'Solution for a mountain group, moved from WordPress, with member sign-in. Astro, Cloudflare, Better Auth.',
     },
     beyondTitle: 'Beyond work',
     beyond:

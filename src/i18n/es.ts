@@ -27,8 +27,7 @@ export const es: Content = {
     contact: 'Contacto',
   },
   hero: {
-    eyebrow: 'Ingeniería, producto y tecnología',
-    role: 'Tecnología pensada con cariño',
+    role: 'Ingeniería, producto y tecnología\npensados con cariño',
     claim: 'Entiendo el conjunto y hago que todo encaje, funcione y siga creciendo.',
     lead: 'Diseño y desarrollo aplicaciones de principio a fin, para que cada persona disfrute dando lo mejor que tiene. Más de {software} años en software y más de {total} como ingeniera.',
     getInTouch: 'Escríbeme',
@@ -85,7 +84,7 @@ export const es: Content = {
       studio: {
         role: 'Mi marca',
         intro:
-          'Mis proyectos individuales: webs para personas y grupos cercanos, e IZARIMA, una app de astrología y autoconocimiento en preparación. Con la misma forma de construir.',
+          'Mis proyectos individuales: soluciones para personas y grupos cercanos, e IZARIMA, una app de astrología y autoconocimiento en preparación. Con la misma forma de construir.',
         bullets: [],
         tags: [],
       },
@@ -150,7 +149,7 @@ export const es: Content = {
     stack: ['Claude', 'Revisiones automáticas', 'Tareas programadas'],
   },
   work: {
-    meta: { title: 'Proyectos · Violeta Calvo', description: 'Casos de estudio y webs de Violeta Calvo: automatización con IA y webs hechas con Sustrai Studio.' },
+    meta: { title: 'Proyectos · Violeta Calvo', description: 'Casos de estudio y proyectos de Violeta Calvo: automatización con IA y soluciones hechas con Sustrai Studio.' },
     eyebrow: 'Proyectos',
     heading: 'Algunas cosas que he creado',
     seeAll: 'Ver todos los proyectos',
@@ -160,21 +159,21 @@ export const es: Content = {
   },
   projects: {
     eyebrow: 'Proyectos',
-    heading: 'Webs hechas con Sustrai Studio',
-    text: 'Sustrai Studio es mi marca para webs de personas y grupos cercanos, de la primera idea a la publicación.',
+    heading: 'Soluciones hechas con Sustrai Studio',
+    text: 'Sustrai Studio es mi marca para soluciones a medida de personas y grupos cercanos, de la primera idea a la publicación.',
     backendLabel: 'Backend',
     items: {
       zirkoloretsua: {
         client: 'Compañía de circo',
-        summary: 'Web con sus espectáculos y una agenda que la compañía actualiza sola.',
-        text: 'Web en castellano y euskera con sus espectáculos y la agenda de actuaciones, que la compañía actualiza sola desde un panel con acceso por código de correo. Diseño de Jabugrafik.',
+        summary: 'Sus espectáculos y una agenda que la compañía actualiza sola.',
+        text: 'En castellano y euskera con sus espectáculos y la agenda de actuaciones, que la compañía actualiza sola desde un panel con acceso por código de correo. Diseño de Jabugrafik.',
         backend: 'Un pequeño Worker de Cloudflare con una base de datos D1 para la agenda, y un panel de administración con acceso por código de correo (Cloudflare Access) donde la compañía añade sus propios eventos.',
         imageAlt: 'Portada de la web de Zirkoloretsua',
       },
       laluciernaga: {
         client: 'Grupo de montaña',
         summary: 'Las excursiones, fotos y poesías del grupo, traídas desde WordPress, con acceso para miembros.',
-        text: 'Web del grupo con sus excursiones, fotos y poesías, traída desde WordPress. Los miembros entran con su cuenta para ver los detalles, y quien administra aprueba cada acceso nuevo.',
+        text: 'El grupo reúne sus excursiones, fotos y poesías, traídas desde WordPress. Los miembros entran con su cuenta para ver los detalles, y quien administra aprueba cada acceso nuevo.',
         backend: 'Cloudflare Workers con base de datos D1 y almacenamiento de archivos R2, acceso con Better Auth y un panel para añadir las entradas de las excursiones. Las fotos se reducen en el navegador y el servidor rechaza las de más de 1 MB.',
         imageAlt: 'Portada de la web de La Luciérnaga',
       },
@@ -241,7 +240,7 @@ export const es: Content = {
     activeLink: { label: 'Salí en Diario de Navarra: «Pole dance: les cambió la vida»', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Educación y comunidad',
     communityText:
-      'La educación y la comunidad me importan mucho. He sido madre homeschooler y ahora mi hijo va a una escuela alternativa con enfoque Montessori. Lo que más valoro es una educación que respete los ritmos de cada niño y le ayude a escucharse, resolver conflictos y colaborar. También participo en proyectos con otras familias.',
+      'La educación y la comunidad me importan mucho. He sido madre homeschooler y ahora mi hijo va a una escuela alternativa con enfoque Montessori. Lo que más valoro es una educación que respete los ritmos de cada persona y la ayude a escucharse, resolver conflictos y colaborar. También participo en proyectos con otras familias.',
     enjoyTitle: 'También disfruto',
     enjoy: [
       'Jugar con mi hijo',
@@ -286,7 +285,7 @@ export const es: Content = {
     experience: 'Experiencia',
     jobs: {
       sustrailab: 'Apps web y SaaS creadas en equipo, con mi socia, con un equipo de agentes de IA que construye y revisa.',
-      studio: 'Mis proyectos individuales: webs para personas y grupos cercanos, e IZARIMA (astrología y autoconocimiento), en preparación.',
+      studio: 'Mis proyectos individuales: soluciones para personas y grupos cercanos, e IZARIMA (astrología y autoconocimiento), en preparación.',
       hiboo:
         'Migración del backend a arquitectura hexagonal; rol rotativo de Tech Lead en el trío de producto. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead desde agosto de 2022: 1:1, revisión de PRs y diseño técnico. Node.js, React, PostgreSQL, AWS.',
@@ -303,8 +302,8 @@ export const es: Content = {
     ],
     projectsTitle: 'Proyectos · Sustrai Studio',
     projects: {
-      zirkoloretsua: 'Web de una compañía de circo (ES/EU) con agenda que gestiona la compañía. Next.js, Cloudflare Workers, D1.',
-      laluciernaga: 'Web de un grupo de montaña traída desde WordPress, con acceso para miembros. Astro, Cloudflare, Better Auth.',
+      zirkoloretsua: 'Solución para una compañía de circo (ES/EU), con agenda que gestiona la compañía. Next.js, Cloudflare Workers, D1.',
+      laluciernaga: 'Solución para un grupo de montaña, traída desde WordPress, con acceso para miembros. Astro, Cloudflare, Better Auth.',
     },
     beyondTitle: 'Fuera del trabajo',
     beyond:
