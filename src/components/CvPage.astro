@@ -207,7 +207,7 @@ const teasers = [
                   <header class="job-head">
                     <div>
                       <h3 class="job-company">
-                        {item.id in jobLogos && <img class="job-logo" src={jobLogos[item.id as keyof typeof jobLogos]} alt="" width="44" height="44" />}
+                        {item.id in jobLogos && <img class:list={['job-logo', `job-logo-${item.id}`]} src={jobLogos[item.id as keyof typeof jobLogos]} alt="" width="44" height="44" />}
                         {item.company}
                         {isCurrent && <span class="badge">{t.experience.current}</span>}
                       </h3>
