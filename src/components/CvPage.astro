@@ -1,5 +1,6 @@
 ---
 import sustraiLabLogo from '../assets/sustrailab-isotipo.svg';
+import sustraiStudioLogo from '../assets/isotipo.png';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
@@ -48,6 +49,8 @@ const values = [
 
 // Only the latest jobs show in full; the rest open on demand to keep the page short.
 const expandedJobs = new Set(timeline.filter((item) => item.kind === 'job').slice(0, 3).map((item) => item.id));
+
+const jobLogos = { sustrailab: sustraiLabLogo.src, studio: sustraiStudioLogo.src };
 
 const nodeColors = ['#7E5A9B', '#7FB7B4', '#8FAF9B'];
 
@@ -205,7 +208,7 @@ const teasers = [
                   <header class="job-head">
                     <div>
                       <h3 class="job-company">
-                        {item.id === 'sustrailab' && <img class="job-logo" src={sustraiLabLogo.src} alt="" width="36" height="36" />}
+                        {item.id in jobLogos && <img class="job-logo" src={jobLogos[item.id as keyof typeof jobLogos]} alt="" width="44" height="44" />}
                         {item.company}
                         {isCurrent && <span class="badge">{t.experience.current}</span>}
                       </h3>

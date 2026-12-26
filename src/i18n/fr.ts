@@ -85,7 +85,7 @@ export const fr: Content = {
       studio: {
         role: 'Ma marque',
         intro:
-          'Mes projets individuels : des sites pour des personnes et des groupes proches, et IZARIMA, une appli d’astrologie et de connaissance de soi en préparation. Construits de la même façon.',
+          'Mes projets individuels : des solutions pour des personnes et des groupes proches, et IZARIMA, une appli d’astrologie et de connaissance de soi en préparation. Construits de la même façon.',
         bullets: [],
         tags: [],
       },
@@ -150,7 +150,7 @@ export const fr: Content = {
     stack: ['Claude', 'Relectures automatiques', 'Tâches programmées'],
   },
   work: {
-    meta: { title: 'Projets · Violeta Calvo', description: 'Études de cas et sites de Violeta Calvo : automatisation avec l’IA et sites créés avec Sustrai Studio.' },
+    meta: { title: 'Projets · Violeta Calvo', description: 'Études de cas et projets de Violeta Calvo : automatisation avec l’IA et solutions créées avec Sustrai Studio.' },
     eyebrow: 'Projets',
     heading: 'Quelques-unes de mes créations',
     seeAll: 'Voir tous les projets',
@@ -160,21 +160,21 @@ export const fr: Content = {
   },
   projects: {
     eyebrow: 'Projets',
-    heading: 'Sites créés avec Sustrai Studio',
-    text: 'Sustrai Studio est ma marque pour les sites de personnes et de groupes proches, de la première idée à la mise en ligne.',
+    heading: 'Solutions créées avec Sustrai Studio',
+    text: 'Sustrai Studio est ma marque pour des solutions sur mesure pour des personnes et des groupes proches, de la première idée à la mise en ligne.',
     backendLabel: 'Backend',
     items: {
       zirkoloretsua: {
         client: 'Compagnie de cirque',
-        summary: 'Un site avec ses spectacles et un agenda que la compagnie met à jour seule.',
-        text: 'Un site en espagnol et en basque avec ses spectacles et l’agenda des représentations, que la compagnie met à jour seule depuis un espace d’administration avec connexion par code e-mail. Design de Jabugrafik.',
+        summary: 'Ses spectacles et un agenda que la compagnie met à jour seule.',
+        text: 'En espagnol et en basque, avec ses spectacles et l’agenda des représentations, que la compagnie met à jour seule depuis un espace d’administration avec connexion par code e-mail. Design de Jabugrafik.',
         backend: 'Un petit Worker Cloudflare avec une base D1 pour l’agenda, et un espace d’administration avec connexion par code e-mail (Cloudflare Access) où la compagnie ajoute ses propres événements.',
         imageAlt: 'Page d’accueil du site de Zirkoloretsua',
       },
       laluciernaga: {
         client: 'Groupe de montagne',
         summary: 'Les randonnées, photos et poèmes du groupe, migrés depuis WordPress, avec connexion des membres.',
-        text: 'Le site du groupe avec ses randonnées, ses photos et ses poèmes, migré depuis WordPress. Les membres se connectent pour voir les détails, et une personne administratrice valide chaque nouvel accès.',
+        text: 'Le groupe réunit ses randonnées, ses photos et ses poèmes, migrés depuis WordPress. Les membres se connectent pour voir les détails, et une personne administratrice valide chaque nouvel accès.',
         backend: 'Cloudflare Workers avec une base D1 et le stockage de fichiers R2, connexion avec Better Auth et un espace pour ajouter les entrées des randonnées. Les photos sont réduites dans le navigateur et le serveur refuse celles de plus de 1 Mo.',
         imageAlt: 'Page d’accueil du site de La Luciérnaga',
       },
@@ -286,7 +286,7 @@ export const fr: Content = {
     experience: 'Expérience',
     jobs: {
       sustrailab: 'Applis web et SaaS créées en équipe, avec mon associée, avec une équipe d’agents d’IA qui construit et relit.',
-      studio: 'Mes projets individuels : des sites pour des personnes et des groupes proches, et IZARIMA (astrologie et connaissance de soi), en préparation.',
+      studio: 'Mes projets individuels : des solutions pour des personnes et des groupes proches, et IZARIMA (astrologie et connaissance de soi), en préparation.',
       hiboo:
         'Migration du backend vers une architecture hexagonale ; rôle tournant de Tech Lead dans le trio produit. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead à partir d’août 2022 : 1:1, revues de PR et conception technique. Node.js, React, PostgreSQL, AWS.',
@@ -303,8 +303,8 @@ export const fr: Content = {
     ],
     projectsTitle: 'Projets · Sustrai Studio',
     projects: {
-      zirkoloretsua: 'Site d’une compagnie de cirque (ES/EU) avec un agenda géré par la compagnie. Next.js, Cloudflare Workers, D1.',
-      laluciernaga: 'Site d’un groupe de montagne migré depuis WordPress, avec accès membres. Astro, Cloudflare, Better Auth.',
+      zirkoloretsua: 'Solution pour une compagnie de cirque (ES/EU), avec un agenda géré par la compagnie. Next.js, Cloudflare Workers, D1.',
+      laluciernaga: 'Solution pour un groupe de montagne, migrée depuis WordPress, avec accès membres. Astro, Cloudflare, Better Auth.',
     },
     beyondTitle: 'En dehors du travail',
     beyond:

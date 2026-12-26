@@ -857,8 +857,12 @@ details[open] > .job-summary .job-chevron {
   color: #f3f6f2;
 }
 .job-logo {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
+  padding: 4px;
+  object-fit: contain;
+  background: #fbf8f0;
+  border-radius: 50%;
 }
 .job-current .job-company {
   font-size: 28px;
