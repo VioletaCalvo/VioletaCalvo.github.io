@@ -17,16 +17,17 @@ export const fr: Content = {
     newTab: 's’ouvre dans un nouvel onglet',
   },
   nav: {
-    tagline: 'Ingénierie, produit et technologie',
+    tagline: 'Sustrai Studio',
     about: 'À propos',
     experience: 'Expérience',
-    work: 'Réalisations',
+    work: 'Projets',
     roots: 'Racines',
-    education: 'Formation',
-    beyond: 'En dehors du travail',
+    education: 'Apprentissages',
+    beyond: 'C’est aussi moi',
     contact: 'Me contacter',
   },
   hero: {
+    eyebrow: 'Ingénierie, produit et technologie',
     role: 'Une technologie pensée avec soin',
     claim: 'Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir.',
     lead: 'Je conçois et développe des applications de bout en bout, pour que chaque personne prenne plaisir à donner le meilleur d’elle-même. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
@@ -34,7 +35,7 @@ export const fr: Content = {
     viewExperience: 'Voir l’expérience',
     downloadCv: 'Télécharger le CV',
     currently: 'Actuellement',
-    currentRole: 'Technology Partner · SustraiLab',
+    currentRole: 'SustraiLab · Sustrai Studio',
     photoAlt: 'Portrait de Violeta Calvo',
   },
   quote: {
@@ -45,8 +46,8 @@ export const fr: Content = {
     eyebrow: 'À propos',
     heading: 'Ma façon de travailler',
     paragraphs: [
-      'J’ai commencé dans l’industrie (éoliennes, vélos en libre-service et un brevet) avant de passer au logiciel en 2015, où j’ai été Full Stack Engineer et Tech Lead.',
-      'Aujourd’hui, je crée mes propres applications chez SustraiLab avec une équipe d’agents d’IA, en veillant à la qualité du résultat. J’aime travailler avec des objectifs clairs, une culture de l’écrit et de l’autonomie.',
+      'J’ai commencé dans l’industrie et je suis passée au logiciel en 2015. Aujourd’hui, je crée mes propres applis avec une équipe d’agents d’IA, et je signe mes projets individuels sous le nom de Sustrai Studio. Ce qui m’anime, c’est que chaque personne puisse se consacrer à ce qu’elle sait le mieux donner.',
+      'J’aime travailler à distance, avec des objectifs clairs, une culture qui donne de l’autonomie, et grandir avec les personnes avec qui je collabore.',
     ],
     values: [
       { title: 'À distance et en asynchrone', text: 'Des horaires flexibles adaptés à ma vie, avec du temps de concentration protégé.' },
@@ -73,13 +74,20 @@ export const fr: Content = {
       sustrailab: {
         role: 'Technology Partner',
         intro:
-          'Je transforme des idées produit en produits numériques qui fonctionnent, de la stratégie produit à l’architecture, au développement et au déploiement. Je crée des applications web modernes et des produits SaaS en misant sur la simplicité, l’automatisation et les workflows assistés par l’IA.',
+          'Les applis que je crée en équipe, avec mon associée : de l’idée à l’architecture, au développement et au déploiement, avec un accent sur la simplicité et l’automatisation.',
         bullets: [],
-        tags: ['Stratégie produit', 'Architecture', 'SaaS', 'Automatisation', 'Workflows assistés par l’IA'],
+        tags: ['Stratégie produit', 'Architecture', 'SaaS', 'Automatisation', 'Systèmes d’agents d’IA'],
         aiNote: {
-          text: 'J’ai créé une boucle asynchrone d’agents qui supprime le relais manuel entre mes sessions de code et mon associée.',
-          link: 'Async Partner Loop ↓',
+          text: 'J’ai conçu l’équipe d’agents d’IA qui construit et relit nos applis.',
+          link: 'Mon équipe d’agents ↓',
         },
+      },
+      studio: {
+        role: 'Ma marque',
+        intro:
+          'Mes projets individuels : des sites pour des personnes et des groupes proches, et IZARIMA, une appli d’astrologie et de connaissance de soi en préparation. Construits de la même façon.',
+        bullets: [],
+        tags: [],
       },
       hiboo: {
         role: 'Senior Full Stack Engineer',
@@ -126,33 +134,24 @@ export const fr: Content = {
     },
   },
   ai: {
-    eyebrow: 'IA & automatisation',
-    heading: 'Async Partner Loop',
-    text: 'Une boucle de questions et réponses entre mes sessions de code et mon associée, sans relais manuel.',
+    eyebrow: 'Agents d’IA',
+    heading: 'Mon équipe d’agents',
+    text: 'Chaque agent a son rôle et l’un d’eux coordonne les autres.',
     steps: [
-      { title: 'Demander', text: 'Chaque session de code ajoute des questions à une page partagée.' },
-      { title: 'Répondre', text: 'Mon associée répond quand elle peut, depuis son téléphone ou à la voix.' },
-      { title: 'Prévenir', text: 'Un appui sur « prévenir » et je reçois les réponses.' },
-      { title: 'Agir', text: 'Un agent lancé toutes les heures les lit et poursuit le travail.' },
+      { title: 'Penser', text: 'Produit et design.' },
+      { title: 'Construire', text: 'Développement et intégration.' },
+      { title: 'Soigner', text: 'Tests, relecture de code, accessibilité et sécurité.' },
+      { title: 'Veiller', text: 'Erreurs et mise en production.' },
     ],
-    problem: {
-      label: 'Problème',
-      text: 'J’étais le relais humain : je récupérais les questions de chaque session de code, je les envoyais à mon associée, je rassemblais ses réponses et je les recollais dans l’IA.',
-    },
-    solution: {
-      label: 'Solution',
-      text: 'Une page web partagée sur une base de données en temps réel. Les questions arrivent groupées par projet et par lot. Les réponses s’enregistrent toutes seules en brouillon et se synchronisent en direct. Un agent lancé toutes les heures envoie les nouvelles questions, lit les réponses et agit dessus sans que j’intervienne.',
-    },
-    result: {
-      label: 'Résultat',
-      text: 'Mon associée répond quand elle le peut, à son rythme, et je suis prévenue d’un seul appui, ce qui me permet de rester en concentration profonde au lieu de changer de contexte. Plus de relais manuel, plus de réponses à courir après : la boucle question, réponse et action tourne toute seule. Je l’ai automatisée dès le premier jour, parce que relayer l’information à la main est un « design smell », et une ingénieure doit le traiter comme tel.',
-    },
+    problem: { label: 'Le premier', text: 'J’ai commencé avec un agent qui portait les questions entre mes sessions de travail et mon associée, pour ne plus jouer les messagères.' },
+    solution: { label: 'Aujourd’hui', text: 'C’est une équipe : ils pensent, construisent, relisent et surveillent les applis.' },
+    result: { label: 'Mon rôle', text: 'Je décide de ce qui se fait et de ce qui se publie.' },
     stackLabel: 'Stack',
-    stack: ['Claude', 'Base de données en temps réel', 'Exécutions planifiées d’agents', 'Dictée vocale'],
+    stack: ['Claude', 'Relectures automatiques', 'Tâches programmées'],
   },
   work: {
     meta: { title: 'Réalisations · Violeta Calvo', description: 'Études de cas et sites de Violeta Calvo : automatisation avec l’IA et sites créés avec Sustrai Studio.' },
-    eyebrow: 'Réalisations',
+    eyebrow: 'Projets',
     heading: 'Quelques-unes de mes créations',
     seeAll: 'Voir toutes les réalisations',
     patentText: 'Un brevet délivré, déposé en 2012, pendant mes années d’ingénieure conception et développement chez Bonopark.',
@@ -217,7 +216,7 @@ export const fr: Content = {
     patent: { label: 'Co-inventrice · Brevet EP2955092', title: 'Système d’ancrage et de recharge pour vélos électriques de location', url: 'https://patents.google.com/patent/EP2955092B1/fr' },
   },
   education: {
-    eyebrow: 'Formation',
+    eyebrow: 'Apprentissages',
     heading: 'Quatre diplômes d’ingénierie',
     items: [
       { years: '2013 — 2014', title: 'Master en ingénierie des systèmes embarqués', school: 'Euskal Herriko Unibertsitatea', award: 'Prix de la meilleure étudiante' },
@@ -227,7 +226,7 @@ export const fr: Content = {
     ],
   },
   beyond: {
-    eyebrow: 'Un peu plus sur moi',
+    eyebrow: 'C’est aussi moi',
     languagesTitle: 'Langues',
     languages: [
       { name: 'Espagnol', level: 'Langue maternelle' },
@@ -286,8 +285,8 @@ export const fr: Content = {
     ],
     experience: 'Expérience',
     jobs: {
-      sustrailab:
-        'Je transforme des idées produit en applications web et SaaS de bout en bout, en misant sur la simplicité, l’automatisation et les workflows assistés par l’IA.',
+      sustrailab: 'Applis web et SaaS créées en équipe, avec mon associée, avec une équipe d’agents d’IA qui construit et relit.',
+      studio: 'Mes projets individuels : des sites pour des personnes et des groupes proches, et IZARIMA (astrologie et connaissance de soi), en préparation.',
       hiboo:
         'Migration du backend vers une architecture hexagonale ; rôle tournant de Tech Lead dans le trio produit. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead à partir d’août 2022 : 1:1, revues de PR et conception technique. Node.js, React, PostgreSQL, AWS.',

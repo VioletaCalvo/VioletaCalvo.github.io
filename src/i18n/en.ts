@@ -15,6 +15,7 @@ export interface Content {
     contact: string;
   };
   hero: {
+    eyebrow: string;
     role: string;
     claim: string;
     lead: string;
@@ -135,16 +136,17 @@ export const en: Content = {
     newTab: 'opens in a new tab',
   },
   nav: {
-    tagline: 'Engineering, product and technology',
+    tagline: 'Sustrai Studio',
     about: 'About',
     experience: 'Experience',
-    work: 'Work',
+    work: 'Projects',
     roots: 'Roots',
-    education: 'Education',
-    beyond: 'Beyond work',
+    education: 'Learning',
+    beyond: 'This is me too',
     contact: 'Get in touch',
   },
   hero: {
+    eyebrow: 'Engineering, product and technology',
     role: 'Technology made with care',
     claim: 'I understand the whole picture and make it all fit, work and keep growing.',
     lead: 'I design and build applications end to end, so that everyone can enjoy giving the best they have. {software}+ years in software, {total}+ years as an engineer.',
@@ -152,7 +154,7 @@ export const en: Content = {
     viewExperience: 'View experience',
     downloadCv: 'Download CV',
     currently: 'Currently',
-    currentRole: 'Technology Partner · SustraiLab',
+    currentRole: 'SustraiLab · Sustrai Studio',
     photoAlt: 'Portrait of Violeta Calvo',
   },
   quote: {
@@ -163,8 +165,8 @@ export const en: Content = {
     eyebrow: 'About me',
     heading: 'How I work',
     paragraphs: [
-      'I started in industry (wind turbines, bike sharing and a patent) and moved into software in 2015, where I\'ve been a Full Stack Engineer and Tech Lead.',
-      'Today I build my own applications at SustraiLab with a team of AI agents, keeping an eye on the quality of what comes out. I like working with clear goals, a written culture and autonomy.',
+      'I started in industry and moved into software in 2015. Today I build my own apps with a team of AI agents, and I sign my individual projects as Sustrai Studio. What drives me is that everyone can devote themselves to what they give best.',
+      'I like working remotely, with clear goals and a culture that gives autonomy, and growing with the people I work with.',
     ],
     values: [
       { title: 'Remote & async', text: 'Flexible hours that fit my life, with protected focus time.' },
@@ -191,13 +193,20 @@ export const en: Content = {
       sustrailab: {
         role: 'Technology Partner',
         intro:
-          'I turn product ideas into working digital products, covering product strategy, architecture, development and deployment. I build modern web applications and SaaS products with a strong focus on simplicity, automation and AI-assisted workflows.',
+          'The apps I build as a team, with my business partner: from idea to architecture, development and deployment, with a focus on simplicity and automation.',
         bullets: [],
-        tags: ['Product strategy', 'Architecture', 'SaaS', 'Automation', 'AI-assisted workflows'],
+        tags: ['Product strategy', 'Architecture', 'SaaS', 'Automation', 'AI agent systems'],
         aiNote: {
-          text: 'Built an async agent loop that removes the manual relay between my coding sessions and my partner.',
-          link: 'Async Partner Loop ↓',
+          text: 'I designed the team of AI agents that builds and reviews our apps.',
+          link: 'My team of agents ↓',
         },
+      },
+      studio: {
+        role: 'My brand',
+        intro:
+          'My individual projects: websites for people and groups close to me, and IZARIMA, an astrology and self-knowledge app in the making. Built the same way.',
+        bullets: [],
+        tags: [],
       },
       hiboo: {
         role: 'Senior Full Stack Engineer',
@@ -244,33 +253,24 @@ export const en: Content = {
     },
   },
   ai: {
-    eyebrow: 'AI & Automation',
-    heading: 'Async Partner Loop',
-    text: 'A question-and-answer loop between my coding sessions and my business partner, with no manual relay.',
+    eyebrow: 'AI agents',
+    heading: 'My team of agents',
+    text: 'Each agent has its role, and one coordinates the rest.',
     steps: [
-      { title: 'Ask', text: 'Each coding session adds questions to a shared page.' },
-      { title: 'Answer', text: 'My partner replies when she can, from her phone or by voice.' },
-      { title: 'Notify', text: 'One tap on "notify" and I get the answers.' },
-      { title: 'Act', text: 'An hourly agent reads them and continues the work.' },
+      { title: 'Think', text: 'Product and design.' },
+      { title: 'Build', text: 'Development and integration.' },
+      { title: 'Care', text: 'Testing, code review, accessibility and security.' },
+      { title: 'Watch', text: 'Errors and going to production.' },
     ],
-    problem: {
-      label: 'Problem',
-      text: 'I was the human relay: collecting questions from each coding session, sending them to my partner, gathering her answers and pasting them back to the AI.',
-    },
-    solution: {
-      label: 'Solution',
-      text: 'A shared web page on a real-time database. Questions arrive grouped by project and batch. Answers autosave as drafts and sync live. An hourly agent sends new questions, reads the answers and acts on them without my intervention.',
-    },
-    result: {
-      label: 'Result',
-      text: "My partner answers whenever she can, on her own schedule, and I'm notified with one tap, so I can stay in deep focus instead of context-switching. No manual relay, no chasing answers: the question, answer and action loop runs on its own. I automated it from day one, because relaying information by hand is a design smell, and an engineer should treat it like one.",
-    },
+    problem: { label: 'The first one', text: 'I started with one that carried questions between my work sessions and my business partner, so I would not have to be the messenger.' },
+    solution: { label: 'Today', text: 'It is a team: they think, build, review and watch over the apps.' },
+    result: { label: 'My part', text: 'I decide what gets done and what gets published.' },
     stackLabel: 'Stack',
-    stack: ['Claude', 'Real-time database', 'Scheduled agent runs', 'Voice dictation'],
+    stack: ['Claude', 'Automated reviews', 'Scheduled tasks'],
   },
   work: {
     meta: { title: 'Work · Violeta Calvo', description: 'Case studies and websites by Violeta Calvo: AI automation and sites made with Sustrai Studio.' },
-    eyebrow: 'Work',
+    eyebrow: 'Projects',
     heading: 'Some things I’ve built',
     seeAll: 'See all work',
     patentText: 'A granted patent, filed in 2012, from my time as Design and Development Engineer at Bonopark.',
@@ -335,7 +335,7 @@ export const en: Content = {
     patent: { label: 'Co-inventor · Patent EP2955092', title: 'System for anchoring and recharging electric rental bicycles', url: 'https://patents.google.com/patent/EP2955092B1/en' },
   },
   education: {
-    eyebrow: 'Education',
+    eyebrow: 'Learning',
     heading: 'Four engineering degrees',
     items: [
       { years: '2013 — 2014', title: 'MSc in Engineering in Embedded Systems', school: 'Euskal Herriko Unibertsitatea', award: 'Best Student Award' },
@@ -345,7 +345,7 @@ export const en: Content = {
     ],
   },
   beyond: {
-    eyebrow: 'A little more about me',
+    eyebrow: 'This is me too',
     languagesTitle: 'Languages',
     languages: [
       { name: 'Spanish', level: 'Native' },
@@ -404,8 +404,8 @@ export const en: Content = {
     ],
     experience: 'Experience',
     jobs: {
-      sustrailab:
-        'Turning product ideas into web apps and SaaS products end to end, with a focus on simplicity, automation and AI-assisted workflows.',
+      sustrailab: 'Web and SaaS apps built as a team, with my business partner, with a team of AI agents that builds and reviews.',
+      studio: 'My individual projects: websites for people and groups close to me, and IZARIMA (astrology and self-knowledge), in the making.',
       hiboo:
         'Backend migration to a hexagonal architecture; rotating Tech Lead role in the product trio. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead from August 2022: 1:1s, PR reviews and technical design. Node.js, React, PostgreSQL, AWS.',
