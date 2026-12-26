@@ -369,6 +369,9 @@ h3 {
   width: 520px;
   aspect-ratio: 1;
 }
+.hero-spark {
+  opacity: 0;
+}
 .hero-ring {
   position: absolute;
   inset: 0;
@@ -1465,6 +1468,19 @@ details[open] > .job-summary .job-chevron {
   .hero-orbit {
     animation: orbit-dots 1.4s linear infinite;
   }
+  /* Purple sparkles now and then on the dotted circle, each at its own time */
+  .hero-spark {
+    animation: spark 7s ease-in-out infinite;
+  }
+  g:nth-of-type(2) > .hero-spark {
+    animation-delay: 1.7s;
+  }
+  g:nth-of-type(3) > .hero-spark {
+    animation-delay: 3.6s;
+  }
+  g:nth-of-type(4) > .hero-spark {
+    animation-delay: 5.2s;
+  }
   .btn {
     transition:
       background-color 0.15s,
@@ -1491,6 +1507,19 @@ details[open] > .job-summary .job-chevron {
   .btn:active {
     transform: scale(0.97);
     box-shadow: none;
+  }
+}
+
+@keyframes spark {
+  0%,
+  16%,
+  100% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  8% {
+    opacity: 1;
+    transform: scale(1.6) rotate(45deg);
   }
 }
 
