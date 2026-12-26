@@ -1458,6 +1458,49 @@ details[open] > .job-summary .job-chevron {
   gap: 12px;
 }
 
+/* ================= Motion ================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The small dotted circle turns; the connectors and their big dots stay put */
+  .hero-orbit {
+    animation: orbit-dots 1.4s linear infinite;
+  }
+  .btn {
+    transition:
+      background-color 0.15s,
+      color 0.15s,
+      border-color 0.15s,
+      transform 0.2s cubic-bezier(0.23, 1, 0.32, 1),
+      box-shadow 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .btn svg {
+    transition: transform 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  @media (hover: hover) {
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgb(62 42 85 / 0.16);
+    }
+    .btn-ghost:hover {
+      box-shadow: none;
+    }
+    .btn:hover svg {
+      transform: scale(1.18) rotate(-6deg);
+    }
+  }
+  .btn:active {
+    transform: scale(0.97);
+    box-shadow: none;
+  }
+}
+
+/* One dash plus one gap, so the loop has no jump */
+@keyframes orbit-dots {
+  to {
+    stroke-dashoffset: -10;
+  }
+}
+
 /* ================= Responsive ================= */
 
 @media (max-width: 1240px) {
