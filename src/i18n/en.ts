@@ -135,7 +135,7 @@ export const en: Content = {
     newTab: 'opens in a new tab',
   },
   nav: {
-    tagline: 'Product and technology',
+    tagline: 'Engineering, product and technology',
     about: 'About',
     experience: 'Experience',
     work: 'Work',
@@ -147,7 +147,7 @@ export const en: Content = {
   hero: {
     role: 'Technology made with care',
     claim: 'I understand the whole picture and make it all fit, work and keep growing.',
-    lead: 'I believe in work where everyone enjoys giving the best they have, and I put technology at their service.',
+    lead: 'I design and build applications end to end, so that everyone can enjoy giving the best they have. {software}+ years in software, {total}+ years as an engineer.',
     getInTouch: 'Get in touch',
     viewExperience: 'View experience',
     downloadCv: 'Download CV',
@@ -378,7 +378,7 @@ export const en: Content = {
   },
   cv: {
     title: 'Violeta Calvo — CV',
-    role: 'Product and technology',
+    role: 'Engineering, product and technology',
     profile:
       'Engineer with {total}+ years of experience, {software}+ in software. I understand the whole picture and make it all fit, work and keep growing: product, architecture and development with AI agents. I\'ve been a Tech Lead and do my best work in small, empowered remote teams.',
     contact: 'Contact',

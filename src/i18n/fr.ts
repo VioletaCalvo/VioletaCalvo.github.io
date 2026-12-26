@@ -17,7 +17,7 @@ export const fr: Content = {
     newTab: 's’ouvre dans un nouvel onglet',
   },
   nav: {
-    tagline: 'Produit et technologie',
+    tagline: 'Ingénierie, produit et technologie',
     about: 'À propos',
     experience: 'Expérience',
     work: 'Réalisations',
@@ -29,7 +29,7 @@ export const fr: Content = {
   hero: {
     role: 'Une technologie pensée avec soin',
     claim: 'Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir.',
-    lead: 'Je crois en un travail où chaque personne prend plaisir à donner le meilleur d’elle-même, et je mets la technologie à son service.',
+    lead: 'Je conçois et développe des applications de bout en bout, pour que chaque personne prenne plaisir à donner le meilleur d’elle-même. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
     getInTouch: 'Me contacter',
     viewExperience: 'Voir l’expérience',
     downloadCv: 'Télécharger le CV',
@@ -260,7 +260,7 @@ export const fr: Content = {
   },
   cv: {
     title: 'Violeta Calvo — CV',
-    role: 'Produit et technologie',
+    role: 'Ingénierie, produit et technologie',
     profile:
       'Ingénieure avec plus de {total} ans d’expérience, dont plus de {software} dans le logiciel. Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir : produit, architecture et développement avec des agents d’IA. J’ai été Tech Lead et je donne le meilleur de moi-même dans de petites équipes autonomes à distance.',
     contact: 'Contact',
