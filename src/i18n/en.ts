@@ -358,7 +358,7 @@ export const en: Content = {
     activeLink: { label: 'Featured in Diario de Navarra (in Spanish): “Pole dance: it changed their lives”', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Education & community',
     communityText:
-      "Education and community matter a lot to me. I've been a homeschooling mom, and my son now goes to an alternative school with a Montessori approach. What I value most is an education that respects each child's rhythms and helps them listen to themselves, resolve conflicts and collaborate. I also take part in projects with other families.",
+      "Education and community matter a lot to me. I've been a homeschooling mom, and my son now goes to an alternative school with a Montessori approach. What I value most is an education that respects each person's rhythms and helps them listen to themselves, resolve conflicts and collaborate. I also take part in projects with other families.",
     enjoyTitle: 'I also enjoy',
     enjoy: [
       'Playing with my son',

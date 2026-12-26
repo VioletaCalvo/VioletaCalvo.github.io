@@ -240,7 +240,7 @@ export const es: Content = {
     activeLink: { label: 'Salí en Diario de Navarra: «Pole dance: les cambió la vida»', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Educación y comunidad',
     communityText:
-      'La educación y la comunidad me importan mucho. He sido madre homeschooler y ahora mi hijo va a una escuela alternativa con enfoque Montessori. Lo que más valoro es una educación que respete los ritmos de cada niño y le ayude a escucharse, resolver conflictos y colaborar. También participo en proyectos con otras familias.',
+      'La educación y la comunidad me importan mucho. He sido madre homeschooler y ahora mi hijo va a una escuela alternativa con enfoque Montessori. Lo que más valoro es una educación que respete los ritmos de cada persona y la ayude a escucharse, resolver conflictos y colaborar. También participo en proyectos con otras familias.',
     enjoyTitle: 'También disfruto',
     enjoy: [
       'Jugar con mi hijo',

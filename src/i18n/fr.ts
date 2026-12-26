@@ -240,7 +240,7 @@ export const fr: Content = {
     activeLink: { label: 'Dans Diario de Navarra (en espagnol) : « Pole dance : cela leur a changé la vie »', url: 'https://www.diariodenavarra.es/noticias/deportes/2026/12/10/pole-dance-les-cambio-vida-845316-30.html' },
     communityTitle: 'Éducation et communauté',
     communityText:
-      'L’éducation et la communauté comptent beaucoup pour moi. J’ai fait l’instruction en famille, et mon fils va maintenant dans une école alternative d’inspiration Montessori. Ce que je valorise le plus, c’est une éducation qui respecte le rythme de chaque enfant et l’aide à s’écouter, à résoudre les conflits et à collaborer. Je participe aussi à des projets avec d’autres familles.',
+      'L’éducation et la communauté comptent beaucoup pour moi. J’ai fait l’instruction en famille, et mon fils va maintenant dans une école alternative d’inspiration Montessori. Ce que je valorise le plus, c’est une éducation qui respecte le rythme de chaque personne et l’aide à s’écouter, à résoudre les conflits et à collaborer. Je participe aussi à des projets avec d’autres familles.',
     enjoyTitle: 'J’aime aussi',
     enjoy: [
       'Jouer avec mon fils',
