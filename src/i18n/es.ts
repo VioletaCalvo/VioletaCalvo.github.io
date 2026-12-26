@@ -150,10 +150,10 @@ export const es: Content = {
     stack: ['Claude', 'Revisiones automáticas', 'Tareas programadas'],
   },
   work: {
-    meta: { title: 'Trabajo · Violeta Calvo', description: 'Casos de estudio y webs de Violeta Calvo: automatización con IA y webs hechas con Sustrai Studio.' },
+    meta: { title: 'Proyectos · Violeta Calvo', description: 'Casos de estudio y webs de Violeta Calvo: automatización con IA y webs hechas con Sustrai Studio.' },
     eyebrow: 'Proyectos',
     heading: 'Algunas cosas que he creado',
-    seeAll: 'Ver todo el trabajo',
+    seeAll: 'Ver todos los proyectos',
     patentText: 'Una patente concedida, solicitada en 2012, de mis años como ingeniera de diseño y desarrollo en Bonopark.',
     caseStudy: 'Caso de estudio',
     backHome: 'Volver al inicio',

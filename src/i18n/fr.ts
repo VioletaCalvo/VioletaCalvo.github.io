@@ -150,10 +150,10 @@ export const fr: Content = {
     stack: ['Claude', 'Relectures automatiques', 'Tâches programmées'],
   },
   work: {
-    meta: { title: 'Réalisations · Violeta Calvo', description: 'Études de cas et sites de Violeta Calvo : automatisation avec l’IA et sites créés avec Sustrai Studio.' },
+    meta: { title: 'Projets · Violeta Calvo', description: 'Études de cas et sites de Violeta Calvo : automatisation avec l’IA et sites créés avec Sustrai Studio.' },
     eyebrow: 'Projets',
     heading: 'Quelques-unes de mes créations',
-    seeAll: 'Voir toutes les réalisations',
+    seeAll: 'Voir tous les projets',
     patentText: 'Un brevet délivré, déposé en 2012, pendant mes années d’ingénieure conception et développement chez Bonopark.',
     caseStudy: 'Étude de cas',
     backHome: 'Retour à l’accueil',
