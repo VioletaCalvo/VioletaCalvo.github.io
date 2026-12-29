@@ -20,6 +20,7 @@ import {
   monthsBetween,
   monthYear,
   projects,
+  showProjects,
   timeline,
   workPath,
   year,
@@ -58,7 +59,7 @@ const nodeColors = ['#7E5A9B', '#7FB7B4', '#8FAF9B'];
 const projectVisuals = { zirkoloretsua: zirkoloretsuaCircle, laluciernaga: laluciernagaCircle } as const;
 const teasers = [
   { href: `${workPath[lang]}#ai`, kind: t.work.caseStudy, name: t.ai.heading, text: t.ai.text, visual: null },
-  ...projects.map((p) => ({
+  ...(showProjects ? projects : []).map((p) => ({
     href: `${workPath[lang]}#${p.id}`,
     kind: `${t.projects.items[p.id].client} · ${p.year}`,
     name: p.name,
@@ -83,7 +84,6 @@ const teasers = [
         <div class="hero-actions">
           <a class="btn btn-primary" href={`mailto:${contact.email}`}><Icon name="mail" size={18} />{t.hero.getInTouch}</a>
           <a class="btn btn-outline" href="#experience">{t.hero.viewExperience}</a>
-          <a class="btn btn-ghost" href={cvPdfPath(lang)} download><Icon name="download" size={18} />{t.hero.downloadCv}</a>
         </div>
       </div>
 
@@ -162,6 +162,7 @@ const teasers = [
       <div class="section-head">
         <p class="eyebrow">{t.experience.eyebrow}</p>
         <h2>{t.experience.heading}</h2>
+        <a class="btn btn-ghost" href={cvPdfPath(lang)} download><Icon name="download" size={18} />{t.hero.downloadCv}</a>
       </div>
 
       <ol class="timeline">

@@ -202,7 +202,7 @@ export const en: Content = {
       studio: {
         role: 'My brand',
         intro:
-          'My individual projects: solutions for people and groups close to me, and IZARIMA, an astrology and self-knowledge app in the making. Built the same way.',
+          'My own projects, among them IZARIMA, an astrology and self-knowledge app in the making.',
         bullets: [],
         tags: [],
       },
@@ -267,7 +267,7 @@ export const en: Content = {
     stack: ['Claude', 'Automated reviews', 'Scheduled tasks'],
   },
   work: {
-    meta: { title: 'Projects · Violeta Calvo', description: 'Case studies and projects by Violeta Calvo: AI automation and solutions made with Sustrai Studio.' },
+    meta: { title: 'Projects · Violeta Calvo', description: 'Case studies and projects by Violeta Calvo: AI automation, animation and patent.' },
     eyebrow: 'Projects',
     heading: 'Some things I’ve built',
     seeAll: 'See all projects',
@@ -372,7 +372,7 @@ export const en: Content = {
   contact: {
     eyebrow: 'Contact',
     heading: "Let's talk.",
-    text: "Have a product idea, a project, or just want to exchange ideas? I'd love to hear from you.",
+    text: "If you've tried one of my apps or just feel like chatting, write to me. I'd love to read you.",
   },
   cv: {
     title: 'Violeta Calvo — CV',
@@ -403,7 +403,7 @@ export const en: Content = {
     experience: 'Experience',
     jobs: {
       sustrailab: 'Web and SaaS apps built as a team, with my business partner, with a team of AI agents that builds and reviews.',
-      studio: 'My individual projects: solutions for people and groups close to me, and IZARIMA (astrology and self-knowledge), in the making.',
+      studio: 'My own projects, among them IZARIMA (astrology and self-knowledge), in the making.',
       hiboo:
         'Backend migration to a hexagonal architecture; rotating Tech Lead role in the product trio. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead from August 2022: 1:1s, PR reviews and technical design. Node.js, React, PostgreSQL, AWS.',

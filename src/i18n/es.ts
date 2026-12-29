@@ -84,7 +84,7 @@ export const es: Content = {
       studio: {
         role: 'Mi marca',
         intro:
-          'Mis proyectos individuales: soluciones para personas y grupos cercanos, e IZARIMA, una app de astrología y autoconocimiento en preparación. Con la misma forma de construir.',
+          'Mis proyectos propios, entre ellos IZARIMA, una app de astrología y autoconocimiento en preparación.',
         bullets: [],
         tags: [],
       },
@@ -149,7 +149,7 @@ export const es: Content = {
     stack: ['Claude', 'Revisiones automáticas', 'Tareas programadas'],
   },
   work: {
-    meta: { title: 'Proyectos · Violeta Calvo', description: 'Casos de estudio y proyectos de Violeta Calvo: automatización con IA y soluciones hechas con Sustrai Studio.' },
+    meta: { title: 'Proyectos · Violeta Calvo', description: 'Casos de estudio y proyectos de Violeta Calvo: automatización con IA, animación y patente.' },
     eyebrow: 'Proyectos',
     heading: 'Algunas cosas que he creado',
     seeAll: 'Ver todos los proyectos',
@@ -254,7 +254,7 @@ export const es: Content = {
   contact: {
     eyebrow: 'Contacto',
     heading: 'Hablemos.',
-    text: '¿Tienes una idea de producto, un proyecto o simplemente quieres intercambiar ideas? Me encantará saber de ti.',
+    text: 'Si has probado alguna de mis apps o te apetece charlar, escríbeme. Me encantará leerte.',
   },
   cv: {
     title: 'Violeta Calvo — CV',
@@ -285,7 +285,7 @@ export const es: Content = {
     experience: 'Experiencia',
     jobs: {
       sustrailab: 'Apps web y SaaS creadas en equipo, con mi socia, con un equipo de agentes de IA que construye y revisa.',
-      studio: 'Mis proyectos individuales: soluciones para personas y grupos cercanos, e IZARIMA (astrología y autoconocimiento), en preparación.',
+      studio: 'Mis proyectos propios, entre ellos IZARIMA (astrología y autoconocimiento), en preparación.',
       hiboo:
         'Migración del backend a arquitectura hexagonal; rol rotativo de Tech Lead en el trío de producto. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead desde agosto de 2022: 1:1, revisión de PRs y diseño técnico. Node.js, React, PostgreSQL, AWS.',

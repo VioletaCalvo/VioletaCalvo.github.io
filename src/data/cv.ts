@@ -39,6 +39,9 @@ export const projects: { id: ProjectId; name: string; url: string; year: string;
   },
 ];
 
+// The simple websites are hidden until there are projects that better show her work.
+export const showProjects = false;
+
 // Animation made during the HOFF internship.
 export const hoffVideo = { id: 'u1Z9eipeNeU', url: 'https://www.youtube.com/watch?v=u1Z9eipeNeU' };
 
