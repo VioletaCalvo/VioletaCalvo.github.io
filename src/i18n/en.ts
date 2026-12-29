@@ -175,7 +175,7 @@ export const en: Content = {
   },
   experience: {
     eyebrow: 'Experience',
-    heading: 'Building products since 2004',
+    heading: 'Building products',
     present: 'Present',
     current: 'Current',
     careerBreak: 'Career break',
