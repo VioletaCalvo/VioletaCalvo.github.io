@@ -29,7 +29,7 @@ export const es: Content = {
   hero: {
     role: 'Ingeniería, producto y tecnología\npensados con cariño',
     claim: 'Entiendo el conjunto y hago que todo encaje, funcione y siga creciendo.',
-    lead: 'Diseño y desarrollo aplicaciones de principio a fin, para que cada persona disfrute dando lo mejor que tiene. Más de {software} años en software y más de {total} como ingeniera.',
+    lead: 'Diseño y desarrollo aplicaciones de principio a fin, en autonomía o en equipos pequeños. Me gusta ayudar a que cada persona disfrute dando lo mejor que tiene. Más de {software} años en software y más de {total} como ingeniera.',
     getInTouch: 'Escríbeme',
     viewExperience: 'Ver experiencia',
     downloadCv: 'Descargar CV',

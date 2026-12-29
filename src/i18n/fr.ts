@@ -29,7 +29,7 @@ export const fr: Content = {
   hero: {
     role: 'Ingénierie, produit et technologie\npensés avec soin',
     claim: 'Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir.',
-    lead: 'Je conçois et développe des applications de bout en bout, pour que chaque personne prenne plaisir à donner le meilleur d’elle-même. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
+    lead: 'Je conçois et développe des applications de bout en bout, en autonomie ou en petite équipe. J’aime aider chaque personne à prendre plaisir à donner le meilleur d’elle-même. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
     getInTouch: 'Me contacter',
     viewExperience: 'Voir l’expérience',
     downloadCv: 'Télécharger le CV',
