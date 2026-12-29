@@ -57,7 +57,7 @@ export const es: Content = {
   },
   experience: {
     eyebrow: 'Experiencia',
-    heading: 'Creando productos desde 2015',
+    heading: 'Creando productos desde 2004',
     present: 'Actualidad',
     current: 'Actual',
     careerBreak: 'Pausa profesional',
