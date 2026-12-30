@@ -7,7 +7,7 @@ import SiteHeader from './SiteHeader.astro';
 import zirkoloretsuaShot from '../assets/projects/zirkoloretsua.png';
 import laluciernagaShot from '../assets/projects/laluciernaga.png';
 import hoffShot from '../assets/projects/hoff-animation.jpg';
-import { hoffVideo, homePath, projects, workPath, type Lang } from '../data/cv';
+import { hoffVideo, homePath, projects, showProjects, workPath, type Lang } from '../data/cv';
 import { content } from '../i18n';
 
 interface Props {
@@ -26,7 +26,7 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
 
   <main id="main">
     <section class="container work-intro">
-      <a class="back-link" href={homePath[lang]}><Icon name="arrow" size={16} />{t.work.backHome}</a>
+      <a class="back-link" href={homePath[lang]}>{t.work.backHome}</a>
       <div class="section-head">
         <p class="eyebrow">{t.work.eyebrow}</p>
         <h1>{t.work.heading}</h1>
@@ -67,39 +67,40 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
     </section>
 
     <!-- Projects -->
-    <section id="projects" class="container section section-rule">
-      <div class="section-head">
-        <p class="eyebrow">{t.projects.eyebrow}</p>
-        <h2>{t.projects.heading}</h2>
-        <p class="projects-text">{t.projects.text}</p>
-      </div>
-      <ul class="projects">
-        {projects.map((p) => {
-          const item = t.projects.items[p.id];
-          return (
-            <li class="project" id={p.id}>
-              <a class="project-shot" href={p.url} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                <Image src={projectShots[p.id]} alt={item.imageAlt} width={640} height={400} format="webp" />
-              </a>
-              <div class="project-body">
-                <h3 class="job-company">{p.name}</h3>
-                <p class="job-role">{item.client} · {p.year}</p>
-                <p class="job-intro">{item.text}</p>
-                <p class="project-backend"><strong>{t.projects.backendLabel}</strong> {item.backend}</p>
-                <ul class="chips">
-                  {p.tech.map((c) => <li class="chip">{c}</li>)}
-                </ul>
-                <a class="job-link" href={p.url} target="_blank" rel="noopener">
-                  {new URL(p.url).hostname.replace('www.', '')}
-                  <Icon name="external" size={14} />
-                  <span class="sr-only">{newTab}</span>
+    {showProjects && (
+      <section id="projects" class="container section section-rule">
+        <div class="section-head">
+          <p class="eyebrow">{t.projects.eyebrow}</p>
+          <h2>{t.projects.heading}</h2>
+          <p class="projects-text">{t.projects.text}</p>
+        </div>
+        <ul class="projects">
+          {projects.map((p) => {
+            const item = t.projects.items[p.id];
+            return (
+              <li class="project" id={p.id}>
+                <a class="project-shot" href={p.url} target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                  <Image src={projectShots[p.id]} alt={item.imageAlt} width={640} height={400} format="webp" />
                 </a>
-              </div>
-            </li>
-          );
-        })}
-      </ul>
-    </section>
+                <div class="project-body">
+                  <h3 class="job-company">{p.name}</h3>
+                  <p class="job-role">{item.client} · {p.year}</p>
+                  <p class="job-intro">{item.text}</p>
+                  <p class="project-backend"><strong>{t.projects.backendLabel}</strong> {item.backend}</p>
+                  <ul class="chips">
+                    {p.tech.map((c) => <li class="chip">{c}</li>)}
+                  </ul>
+                  <a class="job-link" href={p.url} target="_blank" rel="noopener noreferrer">
+                    {new URL(p.url).hostname.replace('www.', '')}
+                    <span class="sr-only">{newTab}</span>
+                  </a>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )}
 
     <!-- Video: the YouTube player only loads when it is played -->
     <section id="hoff" class="container section section-rule">
@@ -117,9 +118,8 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
           <span class="sr-only">{t.video.play}</span>
         </button>
       </div>
-      <a class="job-link video-link" href={hoffVideo.url} target="_blank" rel="noopener">
+      <a class="job-link video-link" href={hoffVideo.url} target="_blank" rel="noopener noreferrer">
         {t.video.watchOn}
-        <Icon name="external" size={14} />
         <span class="sr-only">{newTab}</span>
       </a>
     </section>
@@ -131,9 +131,8 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
         <h2>{t.roots.patent.title}</h2>
         <p class="section-lead">{t.work.patentText}</p>
       </div>
-      <a class="job-link patent-link" href={t.roots.patent.url} target="_blank" rel="noopener">
-        {new URL(t.roots.patent.url).hostname}
-        <Icon name="external" size={14} />
+      <a class="job-link patent-link" href={t.roots.patent.url} target="_blank" rel="noopener noreferrer">
+        {t.work.seePatent}
         <span class="sr-only">{newTab}</span>
       </a>
     </section>

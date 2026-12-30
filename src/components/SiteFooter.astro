@@ -1,7 +1,10 @@
 ---
+import { Image } from 'astro:assets';
 import Icon from './Icon.astro';
-import { contact, type Lang } from '../data/cv';
+import violetRoots from '../assets/home/violet-roots.webp';
+import { contact, cvPdfPath, type Lang } from '../data/cv';
 import { content } from '../i18n';
+import { home } from '../i18n/home';
 
 interface Props {
   lang: Lang;
@@ -11,33 +14,29 @@ const { lang } = Astro.props;
 const t = content[lang];
 const newTab = `(${t.a11y.newTab})`;
 
-const socials = [
-  { name: 'GitHub', icon: 'github', url: contact.github.url, handle: contact.github.handle },
-  { name: 'LinkedIn', icon: 'linkedin', url: contact.linkedin.url, handle: contact.linkedin.handle },
-  { name: 'Instagram', icon: 'instagram', url: contact.instagram.url, handle: contact.instagram.handle },
+const links = [
+  { name: 'LinkedIn', icon: 'linkedin', url: contact.linkedin.url },
+  { name: 'GitHub', icon: 'github', url: contact.github.url },
+  { name: 'Instagram', icon: 'instagram', url: contact.instagram.url },
+  { name: home[lang].cvLink, icon: 'download', url: cvPdfPath(lang) },
 ] as const;
 ---
 <footer id="contact" class="site-footer">
   <div class="container footer-grid">
+    <Image src={violetRoots} alt="" class="footer-violet petals" />
     <div class="footer-main">
-      <p class="eyebrow eyebrow-light">{t.contact.eyebrow}</p>
       <h2>{t.contact.heading}</h2>
       <p class="footer-text">{t.contact.text}</p>
-      <a class="btn btn-lavender" href={`mailto:${contact.email}`}><Icon name="mail" size={18} />{contact.email}</a>
+      <ul class="footer-links">
+        <li><a href={`mailto:${contact.email}`}><Icon name="mail" size={18} />{contact.email}</a></li>
+        {links.map((l) => (
+          <li>
+            <a href={l.url} target="_blank" rel="noopener noreferrer"><Icon name={l.icon} size={18} />{l.name}<span class="sr-only"> {newTab}</span></a>
+          </li>
+        ))}
+      </ul>
+      <a class="btn btn-lavender" href={`mailto:${contact.email}`}><Icon name="mail" size={18} />{t.hero.getInTouch}</a>
     </div>
-    <ul class="socials">
-      {socials.map((s) => (
-        <li>
-          <a href={s.url} target="_blank" rel="noopener">
-            <Icon name={s.icon} size={22} />
-            <span class="social-name">{s.name}</span>
-            <span class="social-handle">{s.handle}</span>
-            <Icon name="external" size={16} />
-            <span class="sr-only">{newTab}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
   </div>
   <div class="container">
     <div class="footer-bottom">
@@ -46,3 +45,25 @@ const socials = [
     </div>
   </div>
 </footer>
+
+<script>
+  // A few petals fly out when one of the violets is tapped.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll<HTMLElement>('.petals').forEach((violet) => {
+      violet.addEventListener('click', (event) => {
+        for (let i = 0; i < 10; i++) {
+          const petal = document.createElement('i');
+          const angle = (i * Math.PI) / 5;
+          petal.className = 'petal';
+          petal.setAttribute('aria-hidden', 'true');
+          petal.style.left = `${event.clientX}px`;
+          petal.style.top = `${event.clientY}px`;
+          petal.style.setProperty('--x', `${Math.cos(angle) * 90}px`);
+          petal.style.setProperty('--y', `${Math.sin(angle) * 90 + 40}px`);
+          document.body.appendChild(petal);
+          setTimeout(() => petal.remove(), 1200);
+        }
+      });
+    });
+  }
+</script>

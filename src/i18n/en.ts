@@ -53,7 +53,7 @@ export interface Content {
     stackLabel: string;
     stack: string[];
   };
-  work: { meta: { title: string; description: string }; eyebrow: string; heading: string; seeAll: string; patentText: string; caseStudy: string; backHome: string };
+  work: { meta: { title: string; description: string }; eyebrow: string; heading: string; seeAll: string; patentText: string; caseStudy: string; backHome: string; seePatent: string };
   projects: {
     eyebrow: string;
     heading: string;
@@ -147,7 +147,7 @@ export const en: Content = {
   hero: {
     role: 'Engineering, product and technology\nmade with care',
     claim: 'I understand the whole picture and make it all fit, work and keep growing.',
-    lead: 'I design and build applications end to end, so that everyone can enjoy giving the best they have. {software}+ years in software, {total}+ years as an engineer.',
+    lead: 'I design and build applications end to end, on my own or in small teams. I like helping each person enjoy giving the best they have. {software}+ years in software, {total}+ years as an engineer.',
     getInTouch: 'Get in touch',
     viewExperience: 'View experience',
     downloadCv: 'Download CV',
@@ -175,7 +175,7 @@ export const en: Content = {
   },
   experience: {
     eyebrow: 'Experience',
-    heading: 'Building products since 2015',
+    heading: 'Building products',
     present: 'Present',
     current: 'Current',
     careerBreak: 'Career break',
@@ -202,7 +202,7 @@ export const en: Content = {
       studio: {
         role: 'My brand',
         intro:
-          'My individual projects: solutions for people and groups close to me, and IZARIMA, an astrology and self-knowledge app in the making. Built the same way.',
+          'My own projects, among them Izarima, an astrology and self-knowledge app in the making.',
         bullets: [],
         tags: [],
       },
@@ -267,13 +267,14 @@ export const en: Content = {
     stack: ['Claude', 'Automated reviews', 'Scheduled tasks'],
   },
   work: {
-    meta: { title: 'Projects · Violeta Calvo', description: 'Case studies and projects by Violeta Calvo: AI automation and solutions made with Sustrai Studio.' },
+    meta: { title: 'Projects · Violeta Calvo', description: 'Case studies and projects by Violeta Calvo: AI automation, animation and patent.' },
     eyebrow: 'Projects',
     heading: 'Some things I’ve built',
     seeAll: 'See all projects',
     patentText: 'A granted patent, filed in 2012, from my time as Design and Development Engineer at Bonopark.',
     caseStudy: 'Case study',
     backHome: 'Back to home',
+    seePatent: 'See the patent',
   },
   projects: {
     eyebrow: 'Projects',
@@ -372,7 +373,7 @@ export const en: Content = {
   contact: {
     eyebrow: 'Contact',
     heading: "Let's talk.",
-    text: "Have a product idea, a project, or just want to exchange ideas? I'd love to hear from you.",
+    text: "If you've tried one of my apps or just feel like chatting, write to me. I'd love to read you.",
   },
   cv: {
     title: 'Violeta Calvo — CV',
@@ -402,10 +403,10 @@ export const en: Content = {
     ],
     experience: 'Experience',
     jobs: {
-      sustrailab: 'Web and SaaS apps built as a team, with my business partner, with a team of AI agents that builds and reviews.',
-      studio: 'My individual projects: solutions for people and groups close to me, and IZARIMA (astrology and self-knowledge), in the making.',
+      sustrailab: 'Ordua, Dokulan and Aldeko: web and SaaS apps built as a team, with my business partner and a team of AI agents that builds and reviews.',
+      studio: 'My own projects, among them Izarima (astrology and self-knowledge), in the making.',
       hiboo:
-        'Backend migration to a hexagonal architecture; rotating Tech Lead role in the product trio. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
+        'Autonomous, flat team, mostly backend and also frontend; rotating Tech Lead role. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead from August 2022: 1:1s, PR reviews and technical design. Node.js, React, PostgreSQL, AWS.',
       flitdesk:
         'Migrated legacy code to a modern distributed architecture and moved the team to Shape Up. NestJS, GraphQL, MongoDB, GCP.',
@@ -418,7 +419,7 @@ export const en: Content = {
       { company: 'Schneider Electric', role: 'Continuous Improvement Engineer', years: '2004 – 2007' },
       { company: 'Internships', role: 'ULMA Embedded Solutions · HOFF distribution', years: '2014' },
     ],
-    projectsTitle: 'Projects · Sustrai Studio',
+    projectsTitle: 'Tailored solutions · Sustrai Studio',
     projects: {
       zirkoloretsua: 'Solution for a circus company (ES/EU), with a self-managed agenda. Next.js, Cloudflare Workers, D1.',
       laluciernaga: 'Solution for a mountain group, moved from WordPress, with member sign-in. Astro, Cloudflare, Better Auth.',

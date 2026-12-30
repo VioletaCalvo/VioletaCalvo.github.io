@@ -29,7 +29,7 @@ export const fr: Content = {
   hero: {
     role: 'Ingénierie, produit et technologie\npensés avec soin',
     claim: 'Je comprends l’ensemble et je fais en sorte que tout s’emboîte, fonctionne et continue de grandir.',
-    lead: 'Je conçois et développe des applications de bout en bout, pour que chaque personne prenne plaisir à donner le meilleur d’elle-même. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
+    lead: 'Je conçois et développe des applications de bout en bout, en autonomie ou en petite équipe. J’aime aider chaque personne à prendre plaisir à donner le meilleur d’elle-même. Plus de {software} ans dans le logiciel, plus de {total} ans comme ingénieure.',
     getInTouch: 'Me contacter',
     viewExperience: 'Voir l’expérience',
     downloadCv: 'Télécharger le CV',
@@ -57,7 +57,7 @@ export const fr: Content = {
   },
   experience: {
     eyebrow: 'Expérience',
-    heading: 'Je crée des produits depuis 2015',
+    heading: 'Je crée des produits',
     present: 'aujourd’hui',
     current: 'Actuel',
     careerBreak: 'Pause professionnelle',
@@ -84,7 +84,7 @@ export const fr: Content = {
       studio: {
         role: 'Ma marque',
         intro:
-          'Mes projets individuels : des solutions pour des personnes et des groupes proches, et IZARIMA, une appli d’astrologie et de connaissance de soi en préparation. Construits de la même façon.',
+          'Mes propres projets, dont Izarima, une appli d’astrologie et de connaissance de soi en préparation.',
         bullets: [],
         tags: [],
       },
@@ -149,13 +149,14 @@ export const fr: Content = {
     stack: ['Claude', 'Relectures automatiques', 'Tâches programmées'],
   },
   work: {
-    meta: { title: 'Projets · Violeta Calvo', description: 'Études de cas et projets de Violeta Calvo : automatisation avec l’IA et solutions créées avec Sustrai Studio.' },
+    meta: { title: 'Projets · Violeta Calvo', description: 'Études de cas et projets de Violeta Calvo : automatisation avec l’IA, animation et brevet.' },
     eyebrow: 'Projets',
     heading: 'Quelques-unes de mes créations',
     seeAll: 'Voir tous les projets',
     patentText: 'Un brevet délivré, déposé en 2012, pendant mes années d’ingénieure conception et développement chez Bonopark.',
     caseStudy: 'Étude de cas',
     backHome: 'Retour à l’accueil',
+    seePatent: 'Voir le brevet',
   },
   projects: {
     eyebrow: 'Projets',
@@ -254,7 +255,7 @@ export const fr: Content = {
   contact: {
     eyebrow: 'Contact',
     heading: 'Parlons-en.',
-    text: 'Une idée de produit, un projet, ou simplement envie d’échanger ? J’aurai plaisir à vous lire.',
+    text: 'Si vous avez essayé l’une de mes applications ou si vous avez envie d’échanger, écrivez-moi. J’aurai plaisir à vous lire.',
   },
   cv: {
     title: 'Violeta Calvo — CV',
@@ -284,10 +285,10 @@ export const fr: Content = {
     ],
     experience: 'Expérience',
     jobs: {
-      sustrailab: 'Applis web et SaaS créées en équipe, avec mon associée, avec une équipe d’agents d’IA qui construit et relit.',
-      studio: 'Mes projets individuels : des solutions pour des personnes et des groupes proches, et IZARIMA (astrologie et connaissance de soi), en préparation.',
+      sustrailab: 'Ordua, Dokulan et Aldeko : applis web et SaaS créées en équipe, avec mon associée et une équipe d’agents d’IA qui construit et relit.',
+      studio: 'Mes propres projets, dont Izarima (astrologie et connaissance de soi), en préparation.',
       hiboo:
-        'Migration du backend vers une architecture hexagonale ; rôle tournant de Tech Lead dans le trio produit. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
+        'Équipe autonome et horizontale, surtout backend et aussi frontend ; rôle tournant de Tech Lead. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead à partir d’août 2022 : 1:1, revues de PR et conception technique. Node.js, React, PostgreSQL, AWS.',
       flitdesk:
         'Migration du code legacy vers une architecture distribuée moderne et passage de l’équipe à Shape Up. NestJS, GraphQL, MongoDB, GCP.',
@@ -300,7 +301,7 @@ export const fr: Content = {
       { company: 'Schneider Electric', role: 'Ingénieure amélioration continue', years: '2004 – 2007' },
       { company: 'Stages', role: 'ULMA Embedded Solutions · HOFF distribution', years: '2014' },
     ],
-    projectsTitle: 'Projets · Sustrai Studio',
+    projectsTitle: 'Solutions sur mesure · Sustrai Studio',
     projects: {
       zirkoloretsua: 'Solution pour une compagnie de cirque (ES/EU), avec un agenda géré par la compagnie. Next.js, Cloudflare Workers, D1.',
       laluciernaga: 'Solution pour un groupe de montagne, migrée depuis WordPress, avec accès membres. Astro, Cloudflare, Better Auth.',

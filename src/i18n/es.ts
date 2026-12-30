@@ -29,7 +29,7 @@ export const es: Content = {
   hero: {
     role: 'Ingeniería, producto y tecnología\npensados con cariño',
     claim: 'Entiendo el conjunto y hago que todo encaje, funcione y siga creciendo.',
-    lead: 'Diseño y desarrollo aplicaciones de principio a fin, para que cada persona disfrute dando lo mejor que tiene. Más de {software} años en software y más de {total} como ingeniera.',
+    lead: 'Diseño y desarrollo aplicaciones de principio a fin, en autonomía o en equipos pequeños. Me gusta ayudar a que cada persona disfrute dando lo mejor que tiene. Más de {software} años en software y más de {total} como ingeniera.',
     getInTouch: 'Escríbeme',
     viewExperience: 'Ver experiencia',
     downloadCv: 'Descargar CV',
@@ -57,7 +57,7 @@ export const es: Content = {
   },
   experience: {
     eyebrow: 'Experiencia',
-    heading: 'Creando productos desde 2015',
+    heading: 'Creando productos',
     present: 'Actualidad',
     current: 'Actual',
     careerBreak: 'Pausa profesional',
@@ -84,7 +84,7 @@ export const es: Content = {
       studio: {
         role: 'Mi marca',
         intro:
-          'Mis proyectos individuales: soluciones para personas y grupos cercanos, e IZARIMA, una app de astrología y autoconocimiento en preparación. Con la misma forma de construir.',
+          'Mis proyectos propios, entre ellos Izarima, una app de astrología y autoconocimiento en preparación.',
         bullets: [],
         tags: [],
       },
@@ -149,13 +149,14 @@ export const es: Content = {
     stack: ['Claude', 'Revisiones automáticas', 'Tareas programadas'],
   },
   work: {
-    meta: { title: 'Proyectos · Violeta Calvo', description: 'Casos de estudio y proyectos de Violeta Calvo: automatización con IA y soluciones hechas con Sustrai Studio.' },
+    meta: { title: 'Proyectos · Violeta Calvo', description: 'Casos de estudio y proyectos de Violeta Calvo: automatización con IA, animación y patente.' },
     eyebrow: 'Proyectos',
     heading: 'Algunas cosas que he creado',
     seeAll: 'Ver todos los proyectos',
     patentText: 'Una patente concedida, solicitada en 2012, de mis años como ingeniera de diseño y desarrollo en Bonopark.',
     caseStudy: 'Caso de estudio',
     backHome: 'Volver al inicio',
+    seePatent: 'Ver la patente',
   },
   projects: {
     eyebrow: 'Proyectos',
@@ -254,7 +255,7 @@ export const es: Content = {
   contact: {
     eyebrow: 'Contacto',
     heading: 'Hablemos.',
-    text: '¿Tienes una idea de producto, un proyecto o simplemente quieres intercambiar ideas? Me encantará saber de ti.',
+    text: 'Si has probado alguna de mis apps o te apetece charlar, escríbeme. Me encantará leerte.',
   },
   cv: {
     title: 'Violeta Calvo — CV',
@@ -284,10 +285,10 @@ export const es: Content = {
     ],
     experience: 'Experiencia',
     jobs: {
-      sustrailab: 'Apps web y SaaS creadas en equipo, con mi socia, con un equipo de agentes de IA que construye y revisa.',
-      studio: 'Mis proyectos individuales: soluciones para personas y grupos cercanos, e IZARIMA (astrología y autoconocimiento), en preparación.',
+      sustrailab: 'Ordua, Dokulan y Aldeko: apps web y SaaS creadas en equipo, con mi socia y un equipo de agentes de IA que construye y revisa.',
+      studio: 'Mis proyectos propios, entre ellos Izarima (astrología y autoconocimiento), en preparación.',
       hiboo:
-        'Migración del backend a arquitectura hexagonal; rol rotativo de Tech Lead en el trío de producto. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
+        'Equipo autónomo y horizontal, sobre todo backend y también frontend; rol rotativo de Tech Lead. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead desde agosto de 2022: 1:1, revisión de PRs y diseño técnico. Node.js, React, PostgreSQL, AWS.',
       flitdesk:
         'Migración de código legacy a una arquitectura distribuida moderna y paso del equipo a Shape Up. NestJS, GraphQL, MongoDB, GCP.',
@@ -300,7 +301,7 @@ export const es: Content = {
       { company: 'Schneider Electric', role: 'Ingeniera de mejora continua', years: '2004 – 2007' },
       { company: 'Prácticas', role: 'ULMA Embedded Solutions · HOFF distribution', years: '2014' },
     ],
-    projectsTitle: 'Proyectos · Sustrai Studio',
+    projectsTitle: 'Soluciones a medida · Sustrai Studio',
     projects: {
       zirkoloretsua: 'Solución para una compañía de circo (ES/EU), con agenda que gestiona la compañía. Next.js, Cloudflare Workers, D1.',
       laluciernaga: 'Solución para un grupo de montaña, traída desde WordPress, con acceso para miembros. Astro, Cloudflare, Better Auth.',
