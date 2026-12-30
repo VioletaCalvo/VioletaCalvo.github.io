@@ -5,6 +5,7 @@ import LangSwitch from './LangSwitch.astro';
 import isotipo from '../assets/isotipo.png';
 import { homePath, workPath, type Lang } from '../data/cv';
 import { content } from '../i18n';
+import { home as homeText } from '../i18n/home';
 
 interface Props {
   lang: Lang;
@@ -13,18 +14,16 @@ interface Props {
 
 const { lang, current } = Astro.props;
 const t = content[lang];
+const h = homeText[lang];
 const home = homePath[lang];
 const isHome = current === 'home';
 // On the home page the sections are anchors; from any other page they live on the home page.
 const section = (id: string) => (isHome ? `#${id}` : `${home}#${id}`);
 
 const navItems = [
-  { href: section('about'), label: t.nav.about },
+  { href: section('how'), label: h.nav.how },
+  { href: section('apps'), label: h.nav.apps },
   { href: section('experience'), label: t.nav.experience },
-  { href: isHome ? '#work' : workPath[lang], label: t.nav.work, current: current === 'work' },
-  { href: section('roots'), label: t.nav.roots },
-  { href: section('education'), label: t.nav.education },
-  { href: section('beyond'), label: t.nav.beyond },
 ];
 ---
 <header class="site-header">
@@ -40,7 +39,7 @@ const navItems = [
     <nav class="main-nav" id="main-nav" aria-label={t.a11y.mainNav} data-open="false">
       <ul class="nav-links">
         {navItems.map((item) => (
-          <li><a class="nav-link" href={item.href} aria-current={item.current ? 'page' : undefined}>{item.label}</a></li>
+          <li><a class="nav-link" href={item.href}>{item.label}</a></li>
         ))}
         <li class="nav-contact"><a class="nav-link" href="#contact">{t.nav.contact}</a></li>
       </ul>
@@ -74,7 +73,13 @@ const navItems = [
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', (open ? toggle.dataset.closeLabel : toggle.dataset.openLabel) ?? '');
       nav.dataset.open = String(open);
+      if (open) nav.querySelector('a')?.focus();
     };
+    // Close the menu once the keyboard focus leaves the header.
+    toggle.closest('header')?.addEventListener('focusout', (e) => {
+      const next = e.relatedTarget;
+      if (next instanceof Node && !toggle.closest('header')?.contains(next)) setOpen(false);
+    });
     toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
     nav.addEventListener('click', (e) => {
       if ((e.target as HTMLElement).closest('a')) setOpen(false);

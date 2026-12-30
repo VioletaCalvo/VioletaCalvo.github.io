@@ -26,7 +26,7 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
 
   <main id="main">
     <section class="container work-intro">
-      <a class="back-link" href={homePath[lang]}><Icon name="arrow" size={16} />{t.work.backHome}</a>
+      <a class="back-link" href={homePath[lang]}>{t.work.backHome}</a>
       <div class="section-head">
         <p class="eyebrow">{t.work.eyebrow}</p>
         <h1>{t.work.heading}</h1>
@@ -79,7 +79,7 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
             const item = t.projects.items[p.id];
             return (
               <li class="project" id={p.id}>
-                <a class="project-shot" href={p.url} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <a class="project-shot" href={p.url} target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
                   <Image src={projectShots[p.id]} alt={item.imageAlt} width={640} height={400} format="webp" />
                 </a>
                 <div class="project-body">
@@ -90,9 +90,8 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
                   <ul class="chips">
                     {p.tech.map((c) => <li class="chip">{c}</li>)}
                   </ul>
-                  <a class="job-link" href={p.url} target="_blank" rel="noopener">
+                  <a class="job-link" href={p.url} target="_blank" rel="noopener noreferrer">
                     {new URL(p.url).hostname.replace('www.', '')}
-                    <Icon name="external" size={14} />
                     <span class="sr-only">{newTab}</span>
                   </a>
                 </div>
@@ -119,9 +118,8 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
           <span class="sr-only">{t.video.play}</span>
         </button>
       </div>
-      <a class="job-link video-link" href={hoffVideo.url} target="_blank" rel="noopener">
+      <a class="job-link video-link" href={hoffVideo.url} target="_blank" rel="noopener noreferrer">
         {t.video.watchOn}
-        <Icon name="external" size={14} />
         <span class="sr-only">{newTab}</span>
       </a>
     </section>
@@ -133,9 +131,8 @@ const projectShots = { zirkoloretsua: zirkoloretsuaShot, laluciernaga: laluciern
         <h2>{t.roots.patent.title}</h2>
         <p class="section-lead">{t.work.patentText}</p>
       </div>
-      <a class="job-link patent-link" href={t.roots.patent.url} target="_blank" rel="noopener">
-        {new URL(t.roots.patent.url).hostname}
-        <Icon name="external" size={14} />
+      <a class="job-link patent-link" href={t.roots.patent.url} target="_blank" rel="noopener noreferrer">
+        {t.work.seePatent}
         <span class="sr-only">{newTab}</span>
       </a>
     </section>

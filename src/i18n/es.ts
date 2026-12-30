@@ -84,7 +84,7 @@ export const es: Content = {
       studio: {
         role: 'Mi marca',
         intro:
-          'Mis proyectos propios, entre ellos IZARIMA, una app de astrología y autoconocimiento en preparación.',
+          'Mis proyectos propios, entre ellos Izarima, una app de astrología y autoconocimiento en preparación.',
         bullets: [],
         tags: [],
       },
@@ -156,6 +156,7 @@ export const es: Content = {
     patentText: 'Una patente concedida, solicitada en 2012, de mis años como ingeniera de diseño y desarrollo en Bonopark.',
     caseStudy: 'Caso de estudio',
     backHome: 'Volver al inicio',
+    seePatent: 'Ver la patente',
   },
   projects: {
     eyebrow: 'Proyectos',
@@ -284,10 +285,10 @@ export const es: Content = {
     ],
     experience: 'Experiencia',
     jobs: {
-      sustrailab: 'Apps web y SaaS creadas en equipo, con mi socia, con un equipo de agentes de IA que construye y revisa.',
-      studio: 'Mis proyectos propios, entre ellos IZARIMA (astrología y autoconocimiento), en preparación.',
+      sustrailab: 'Ordua, Dokulan y Aldeko: apps web y SaaS creadas en equipo, con mi socia y un equipo de agentes de IA que construye y revisa.',
+      studio: 'Mis proyectos propios, entre ellos Izarima (astrología y autoconocimiento), en preparación.',
       hiboo:
-        'Migración del backend a arquitectura hexagonal; rol rotativo de Tech Lead en el trío de producto. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
+        'Equipo autónomo y horizontal, sobre todo backend y también frontend; rol rotativo de Tech Lead. TypeScript, Node.js, React, PostgreSQL, GraphQL.',
       greenly: 'Tech Lead desde agosto de 2022: 1:1, revisión de PRs y diseño técnico. Node.js, React, PostgreSQL, AWS.',
       flitdesk:
         'Migración de código legacy a una arquitectura distribuida moderna y paso del equipo a Shape Up. NestJS, GraphQL, MongoDB, GCP.',
@@ -300,7 +301,7 @@ export const es: Content = {
       { company: 'Schneider Electric', role: 'Ingeniera de mejora continua', years: '2004 – 2007' },
       { company: 'Prácticas', role: 'ULMA Embedded Solutions · HOFF distribution', years: '2014' },
     ],
-    projectsTitle: 'Proyectos · Sustrai Studio',
+    projectsTitle: 'Soluciones a medida · Sustrai Studio',
     projects: {
       zirkoloretsua: 'Solución para una compañía de circo (ES/EU), con agenda que gestiona la compañía. Next.js, Cloudflare Workers, D1.',
       laluciernaga: 'Solución para un grupo de montaña, traída desde WordPress, con acceso para miembros. Astro, Cloudflare, Better Auth.',
