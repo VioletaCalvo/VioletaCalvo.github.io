@@ -308,7 +308,7 @@ export const es: Content = {
     },
     beyondTitle: 'Fuera del trabajo',
     beyond:
-      'Pole dance y acrobacias, buceo, acuarela y guitarra. Participo en proyectos de educación y comunidad con otras familias.',
+      'Pole dance, buceo, acuarela y lettering. Maternidad y acompañamiento consciente: respeto a los ritmos y a cada ser en su totalidad.',
   },
   notFound: {
     title: 'Página no encontrada · Violeta Calvo',

@@ -308,7 +308,7 @@ export const fr: Content = {
     },
     beyondTitle: 'En dehors du travail',
     beyond:
-      'Pole dance et acrobaties, plongée, aquarelle et guitare. Engagée dans des projets d’éducation et de communauté avec d’autres familles.',
+      'Pole dance, plongée, aquarelle et lettering. Maternité et accompagnement conscient : le respect des rythmes et de chaque être dans sa globalité.',
   },
   notFound: {
     title: 'Page introuvable · Violeta Calvo',

@@ -426,7 +426,7 @@ export const en: Content = {
     },
     beyondTitle: 'Beyond work',
     beyond:
-      'Pole dance & acrobatics, scuba diving, watercolors and guitar. Involved in education and community projects with other families.',
+      'Pole dance, scuba diving, watercolours and lettering. Motherhood and conscious guidance: respect for each person’s pace and for every being as a whole.',
   },
   notFound: {
     title: 'Page not found · Violeta Calvo',
