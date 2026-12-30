@@ -82,7 +82,7 @@ export const home: Record<Lang, HomeText> = {
       schneider: 'Mejora continua y herramientas VBA para los responsables.',
     },
     also: {
-      text: 'Pole dance, acrobacias, buceo y acuarela. Me importa una educación que respete los ritmos de cada persona.',
+      text: 'Pole dance, buceo, acuarela y lettering. Maternidad y acompañamiento consciente: respeto a los ritmos y a cada ser en su totalidad.',
       newsLink: 'En Diario de Navarra: «Pole dance: les cambió la vida»',
       languages: 'Castellano nativo · Inglés B2 · Francés B2 · Euskera B1',
       pole: 'Pole',
@@ -150,7 +150,7 @@ export const home: Record<Lang, HomeText> = {
       schneider: 'Continuous improvement and VBA tools for team managers.',
     },
     also: {
-      text: 'Pole dance, acrobatics, scuba diving and watercolours. I care about an education that respects each person’s pace.',
+      text: 'Pole dance, scuba diving, watercolours and lettering. Motherhood and conscious guidance: respect for each person’s pace and for every being as a whole.',
       newsLink: 'In Diario de Navarra (in Spanish): “Pole dance: it changed their lives”',
       languages: 'Spanish native · English B2 · French B2 · Basque B1',
       pole: 'Pole',
@@ -218,7 +218,7 @@ export const home: Record<Lang, HomeText> = {
       schneider: 'Amélioration continue et outils VBA pour les responsables.',
     },
     also: {
-      text: 'Pole dance, acrobaties, plongée et aquarelle. Je tiens à une éducation qui respecte le rythme de chaque personne.',
+      text: 'Pole dance, plongée, aquarelle et lettering. Maternité et accompagnement conscient : le respect des rythmes et de chaque être dans sa globalité.',
       newsLink: 'Dans Diario de Navarra (en espagnol) : « Pole dance : cela leur a changé la vie »',
       languages: 'Espagnol langue maternelle · Anglais B2 · Français B2 · Basque B1',
       pole: 'Pole',
