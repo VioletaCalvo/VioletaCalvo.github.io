@@ -82,7 +82,7 @@ export const home: Record<Lang, HomeText> = {
       schneider: 'Mejora continua y herramientas VBA para los responsables.',
     },
     also: {
-      text: 'Pole dance, buceo, acuarela y lettering. Maternidad y educación consciente: me importa un acompañamiento que respete los ritmos y a cada ser en su totalidad.',
+      text: 'Pole dance, buceo, acuarela y lettering. Maternidad y acompañamiento consciente, que respete los ritmos y a cada ser en su totalidad.',
       newsLink: 'En Diario de Navarra: «Pole dance: les cambió la vida»',
       languages: 'Castellano nativo · Inglés B2 · Francés B2 · Euskera B1',
       pole: 'Pole',
@@ -150,7 +150,7 @@ export const home: Record<Lang, HomeText> = {
       schneider: 'Continuous improvement and VBA tools for team managers.',
     },
     also: {
-      text: 'Pole dance, scuba diving, watercolours and lettering. Motherhood and conscious education: I care about accompanying in a way that respects each pace and each being as a whole.',
+      text: 'Pole dance, scuba diving, watercolours and lettering. Motherhood and conscious guidance that respects each pace and each being as a whole.',
       newsLink: 'In Diario de Navarra (in Spanish): “Pole dance: it changed their lives”',
       languages: 'Spanish native · English B2 · French B2 · Basque B1',
       pole: 'Pole',
@@ -218,7 +218,7 @@ export const home: Record<Lang, HomeText> = {
       schneider: 'Amélioration continue et outils VBA pour les responsables.',
     },
     also: {
-      text: 'Pole dance, plongée, aquarelle et lettering. Maternité et éducation consciente : je tiens à un accompagnement qui respecte les rythmes et chaque être dans sa globalité.',
+      text: 'Pole dance, plongée, aquarelle et lettering. Maternité et accompagnement conscient, qui respecte les rythmes et chaque être dans sa globalité.',
       newsLink: 'Dans Diario de Navarra (en espagnol) : « Pole dance : cela leur a changé la vie »',
       languages: 'Espagnol langue maternelle · Anglais B2 · Français B2 · Basque B1',
       pole: 'Pole',
